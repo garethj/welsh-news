@@ -2,6 +2,205 @@
   "date": "2026-11-30",
   "headlines": [
     {
+      "guid": "https://golwg.360.cymru/?p=2210918",
+      "welsh": "Cyhuddo Llywodraeth Cymru o ‘beryglu diogelwch cenedlaethol’",
+      "english": "The Welsh Government accused of ‘endangering national security’",
+      "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2210918-cyhuddo-llywodraeth-cymru-beryglu-diogelwch?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=Y0s0WALR",
+      "pubDate": "Mon, 30 Nov 2026 15:34:07 +0000",
+      "feedPosition": 0,
+      "fetchedAt": "2026-11-30T19:00:04.171Z",
+      "category": null,
+      "welshGlosses": [
+        "accuse",
+        "Governing",
+        "Wales",
+        "of",
+        "endanger",
+        "safety",
+        "national"
+      ],
+      "englishGlosses": [
+        "Y",
+        "Cymraeg",
+        "Cymru",
+        "cynhyrfwr",
+        "o",
+        "peryglu",
+        "cenedlaethol",
+        "ariannol"
+      ]
+    },
+    {
+      "guid": "https://golwg.360.cymru/?p=2210923",
+      "welsh": "Ai Pontypridd fydd Tref Ddiwylliant gynta’r Deyrnas Unedig?",
+      "english": "Will Pontypridd be the United Kingdom's first City of Culture?",
+      "url": "https://golwg.360.cymru/newyddion/cymru/2210923-pontypridd-fydd-tref-ddiwylliant-gynta-deyrnas?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=OysPl3ND",
+      "pubDate": "Mon, 30 Nov 2026 15:03:49 +0000",
+      "feedPosition": 1,
+      "fetchedAt": "2026-11-30T19:00:04.171Z",
+      "category": null,
+      "welshGlosses": [
+        "is it...?",
+        "pontypriodd",
+        "will be",
+        "Town",
+        "Culture",
+        "first",
+        "Kingdom",
+        "Evil"
+      ],
+      "englishGlosses": [
+        "Will.",
+        "Roedd yn byw yn",
+        "bod",
+        "'r",
+        "sempyr",
+        "Y Deyrnas",
+        "cyntaf",
+        "Dinas",
+        "o",
+        "Diwylliant"
+      ]
+    },
+    {
+      "guid": "https://golwg.360.cymru/?p=2210920",
+      "welsh": "Rhybudd am lifogydd yn y de a’r canolbarth",
+      "english": "Flood warning in the south and central regions",
+      "url": "https://golwg.360.cymru/newyddion/cymru/2210920-rhybudd-lifogydd-canolbarth-2?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=AOsR07OD",
+      "pubDate": "Mon, 30 Nov 2026 14:15:58 +0000",
+      "feedPosition": 2,
+      "fetchedAt": "2026-11-30T19:00:04.171Z",
+      "category": null,
+      "welshGlosses": [
+        "Alert",
+        "for",
+        "floods",
+        "in",
+        "the",
+        "right",
+        "and indemnities and the",
+        "central"
+      ],
+      "englishGlosses": [
+        "Dilyw",
+        "Rhybudd",
+        "yn",
+        "'r",
+        "de",
+        "a",
+        "Canolog",
+        "Rhanbarth"
+      ]
+    },
+    {
+      "guid": "https://golwg.360.cymru/?p=2210790",
+      "welsh": "“Mae’n amlwg nad yw Andy Burnham yn gwrando ar y dystiolaeth”",
+      "english": "“It's obvious that Andy Burnham isn't listening to the evidence”",
+      "url": "https://golwg.360.cymru/newyddion/2210790-amlwg-andy-burnham-gwrando-dystiolaeth?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=oDs4WnEn",
+      "pubDate": "Mon, 30 Nov 2026 13:15:46 +0000",
+      "feedPosition": 3,
+      "fetchedAt": "2026-11-30T19:00:04.171Z",
+      "category": null,
+      "welshGlosses": [
+        "It is a",
+        "obvious",
+        "not",
+        "is",
+        "Andy",
+        "Burnham",
+        "in",
+        "listen",
+        "on",
+        "the",
+        "evidence"
+      ],
+      "englishGlosses": [
+        "Mae'n",
+        "amlwg",
+        "hynny",
+        "Andy",
+        "Burnham",
+        "nid yw'n",
+        "Clyw",
+        "i",
+        "'r",
+        "Tystiolaeth"
+      ]
+    },
+    {
+      "guid": "https://golwg.360.cymru/?p=2210902",
+      "welsh": "“Ymateb hynod, hynod bositif” wedi wythnosau cyntaf Profiad Kyffin",
+      "english": "“Extremely positive response” after the first few weeks of the Kyffin Experience",
+      "url": "https://golwg.360.cymru/newyddion/2210902-ymateb-hynod-hynod-bositif-wedi-wythnosau-cyntaf?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=aAsMa344",
+      "pubDate": "Mon, 30 Nov 2026 12:40:40 +0000",
+      "feedPosition": 4,
+      "fetchedAt": "2026-11-30T19:00:04.171Z",
+      "category": null,
+      "welshGlosses": [
+        "Reply",
+        "Hyndod",
+        "Hyndod",
+        "positive",
+        "after",
+        "Weeks",
+        "first",
+        "Experience",
+        "Kyffin"
+      ],
+      "englishGlosses": [
+        "Yn fawr iawn",
+        "cadarnhaol",
+        "Ateb",
+        "Wedi",
+        "'r",
+        "cyntaf",
+        "ychydig",
+        "wythnos",
+        "o",
+        "'r",
+        "Kyffin",
+        "Profiad"
+      ]
+    },
+    {
+      "guid": "https://golwg.360.cymru/?p=2210894",
+      "welsh": "Lansio Gwobr Goffa Dai Jones Llanilar",
+      "english": "Launch of the Dai Jones Llanilar Memorial Award",
+      "url": "https://golwg.360.cymru/newyddion/cefn-gwlad/2210894-lansio-gwobr-goffa-jones-llanilar?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=W0sDR2PG",
+      "pubDate": "Mon, 30 Nov 2026 11:54:28 +0000",
+      "feedPosition": 5,
+      "fetchedAt": "2026-11-30T19:00:04.171Z",
+      "category": null,
+      "welshGlosses": [
+        "Launch",
+        "reward",
+        "Memorial",
+        "Dai",
+        "Jones",
+        "Llanilar"
+      ],
+      "englishGlosses": [
+        "Lansio",
+        "o",
+        "'r",
+        "dai'own",
+        "Sion Jones",
+        "Llanilar",
+        "Cofeb",
+        "Dyfarnu"
+      ]
+    },
+    {
+      "guid": "https://golwg.360.cymru/?p=2210869",
+      "welsh": "Cefnu ar ddeddfwriaeth i ddileu arglwyddiaeth Peter Mandelson yn “sarhau” dioddefwyr",
+      "english": "Turning our backs on legislation to abolish Peter Mandelson's lordship is “insulting” to victims",
+      "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2210869-cefnu-ddeddfwriaeth-ddileu-arglwyddiaeth-peter?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=aAsMa3Eg",
+      "pubDate": "Mon, 30 Nov 2026 09:48:27 +0000",
+      "feedPosition": 6,
+      "fetchedAt": "2026-11-30T19:00:04.171Z",
+      "category": null
+    },
+    {
       "guid": "https://golwg.360.cymru/?p=2210681",
       "welsh": "Fi a fy Nghi",
       "english": "Me and my Grandma",
@@ -272,87 +471,7 @@
       "feedPosition": 8,
       "fetchedAt": "2026-11-30T00:03:52.956Z",
       "category": null
-    },
-    {
-      "guid": "https://golwg.360.cymru/?p=2210761",
-      "welsh": "Wrecsam yn croesawu’r beirniaid mewn carreg filltir hanesyddol i’w chais am Ddinas Diwylliant y DU",
-      "english": "Wrexham welcomes the judges at a historic milestone in its bid to become the UK City of Culture",
-      "url": "https://golwg.360.cymru/newyddion/cymru/2210761-wrecsam-croesawu-beirniaid-mewn-carreg-filltir?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=LPs8DAMG",
-      "pubDate": "Fri, 27 Nov 2026 09:00:45 +0000",
-      "feedPosition": 9,
-      "fetchedAt": "2026-11-30T00:03:52.956Z",
-      "category": null
-    },
-    {
-      "guid": "https://golwg.360.cymru/?p=2210736",
-      "welsh": "“Mae llythyr Andy Burnham yn cadarnhau nad yw Whitehall yn credu bod Cymru’n wlad go iawn”",
-      "english": "“Andy Burnham's letter confirms that Whitehall does not believe that Wales is a real country”",
-      "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2210736-llythyr-andy-burnham-cadarnhau-whitehall-credu?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=eOsA5725",
-      "pubDate": "Thu, 26 Nov 2026 16:22:16 +0000",
-      "feedPosition": 10,
-      "fetchedAt": "2026-11-30T00:03:52.956Z",
-      "category": null
-    },
-    {
-      "guid": "https://golwg.360.cymru/?p=2210742",
-      "welsh": "Arweinydd Cyngor Gwynedd: ‘Diffyg ariannol cynghorau sir Cymru’n anferth ac yn frawychus’",
-      "english": "Leader of Gwynedd Council: ‘The financial shortfall of Welsh county councils is enormous and alarming’",
-      "url": "https://golwg.360.cymru/newyddion/2210742-arweinydd-cyngor-gwynedd-diffyg-ariannol-cynghorau?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=27sdLw0A",
-      "pubDate": "Thu, 26 Nov 2026 15:56:54 +0000",
-      "feedPosition": 11,
-      "fetchedAt": "2026-11-30T00:03:52.956Z",
-      "category": null
-    },
-    {
-      "guid": "https://golwg.360.cymru/?p=2210728",
-      "welsh": "Cyfleuster newydd yng Nghasnewydd yn trawsnewid mynediad at feddyginiaethau",
-      "english": "A new facility in Newport is transforming access to medicines",
-      "url": "https://golwg.360.cymru/newyddion/iechyd/2210728-cyfleuster-newydd-nghasnewydd-trawsnewid-mynediad?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=18sr7RDY",
-      "pubDate": "Thu, 26 Nov 2026 13:09:17 +0000",
-      "feedPosition": 12,
-      "fetchedAt": "2026-11-30T00:03:52.956Z",
-      "category": null
-    },
-    {
-      "guid": "https://golwg.360.cymru/?p=2210648",
-      "welsh": "£1.2 miliwn i ymchwilio i’r hyn sy’n dal economi Cymru yn ôl",
-      "english": "£1.2 million to investigate what is holding back the Welsh economy",
-      "url": "https://golwg.360.cymru/newyddion/cymru/2210648-miliwn-ymchwilio-economi-cymru?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=GpsLEY4r",
-      "pubDate": "Thu, 26 Nov 2026 07:01:31 +0000",
-      "feedPosition": 13,
-      "fetchedAt": "2026-11-30T00:03:52.956Z",
-      "category": null
-    },
-    {
-      "guid": "https://golwg.360.cymru/?p=2210659",
-      "welsh": "Galw ar gynghorwyr Sir Benfro i wrthwynebu cynllun radar DARC",
-      "english": "Call on Pembrokeshire councillors to oppose the DARC radar plan",
-      "url": "https://golwg.360.cymru/newyddion/amgylchedd/2210659-galw-i-wrthwynebu?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=W0sDR2e7",
-      "pubDate": "Wed, 25 Nov 2026 17:38:57 +0000",
-      "feedPosition": 14,
-      "fetchedAt": "2026-11-30T00:03:52.956Z",
-      "category": null
-    },
-    {
-      "guid": "https://golwg.360.cymru/?p=2210652",
-      "welsh": "Pryder am effaith streiciau athrawon ar ddisgyblion sy’n paratoi at arholiadau",
-      "english": "Concern about the impact of teachers' strikes on students preparing for exams",
-      "url": "https://golwg.360.cymru/newyddion/addysg/2210652-pryder-effaith-streiciau-athrawon-ddisgyblion?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=nAs2yeWY",
-      "pubDate": "Wed, 25 Nov 2026 16:33:33 +0000",
-      "feedPosition": 15,
-      "fetchedAt": "2026-11-30T00:03:52.956Z",
-      "category": null
-    },
-    {
-      "guid": "https://golwg.360.cymru/?p=2210634",
-      "welsh": "Penderfyniad Burnham yn hwb i’r ymgyrch dros annibyniaeth, medd YesCymru",
-      "english": "Burnham's decision is a boost to the campaign for independence, says YesCymru",
-      "url": "https://golwg.360.cymru/newyddion/cymru/2210634-hwb-ir-ymgych?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=gnspd50d",
-      "pubDate": "Wed, 25 Nov 2026 14:09:17 +0000",
-      "feedPosition": 16,
-      "fetchedAt": "2026-11-30T00:03:52.956Z",
-      "category": null
     }
   ],
-  "generatedAt": "2026-11-30T00:03:52.956Z"
+  "generatedAt": "2026-11-30T19:00:04.171Z"
 }
