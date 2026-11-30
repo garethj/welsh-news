@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "headlines": [
     {
       "guid": "https://golwg.360.cymru/?p=2210681",
@@ -8,7 +8,7 @@
       "url": "https://golwg.360.cymru/newyddion/cymru/2210681-nghi-41?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=l1sroBnr",
       "pubDate": "Sat, 28 Nov 2026 07:22:13 +0000",
       "feedPosition": 0,
-      "fetchedAt": "2026-11-29T15:27:40.461Z",
+      "fetchedAt": "2026-11-30T00:03:52.956Z",
       "category": null,
       "welshGlosses": [
         "Me",
@@ -26,11 +26,11 @@
     {
       "guid": "https://golwg.360.cymru/?p=2210828",
       "welsh": "“Cymaint o botensial” gan Ynys Enlli o hyd, bron i 50 mlynedd ers sefydlu’r Ymddiriedolaeth",
-      "english": "“So much potential” still on Bardsey Island, almost 50 years after the Trust was established",
+      "english": "“So much potential” still exists on Bardsey Island, almost 50 years after the Trust was established",
       "url": "https://golwg.360.cymru/newyddion/amgylchedd/2210828-cymaint-botensial-ynys-enlli-bron-mlynedd-sefydlu?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=LPs8DArj",
       "pubDate": "Fri, 27 Nov 2026 17:27:47 +0000",
       "feedPosition": 1,
-      "fetchedAt": "2026-11-29T15:27:40.461Z",
+      "fetchedAt": "2026-11-30T00:03:52.956Z",
       "category": null,
       "welshGlosses": [
         "“So many?”",
@@ -54,6 +54,7 @@
         "Llawer",
         "posibl",
         "o hyd",
+        "bodoli",
         "ar",
         "Ynys Enlli",
         "Ynys",
@@ -74,7 +75,7 @@
       "url": "https://golwg.360.cymru/newyddion/cymru/2210831-ffrog-gaza-deml-heddwch?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=E5sGDRal",
       "pubDate": "Fri, 27 Nov 2026 17:18:05 +0000",
       "feedPosition": 2,
-      "fetchedAt": "2026-11-29T15:27:40.461Z",
+      "fetchedAt": "2026-11-30T00:03:52.956Z",
       "category": null,
       "welshGlosses": [
         "Dress",
@@ -97,11 +98,11 @@
     {
       "guid": "https://golwg.360.cymru/?p=2210815",
       "welsh": "Cytundeb DU a’r UE: Bil ‘torri costau’",
-      "english": "UK-EU Agreement: ‘Cost-cutting’ Bill",
+      "english": "UK-EU Agreement: \"Cost-cutting\" Bill",
       "url": "https://golwg.360.cymru/newyddion/rhyngwladol/2210815-cytundeb-torri-costau?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=l1sroBjg",
       "pubDate": "Fri, 27 Nov 2026 16:59:46 +0000",
       "feedPosition": 3,
-      "fetchedAt": "2026-11-29T15:27:40.461Z",
+      "fetchedAt": "2026-11-30T00:03:52.956Z",
       "category": null,
       "welshGlosses": [
         "Treaty",
@@ -126,7 +127,7 @@
       "url": "https://golwg.360.cymru/newyddion/cymru/2210813-trafnidiaeth-tyson-cymru?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=8ysarEwp",
       "pubDate": "Fri, 27 Nov 2026 16:28:24 +0000",
       "feedPosition": 4,
-      "fetchedAt": "2026-11-29T15:27:40.461Z",
+      "fetchedAt": "2026-11-30T00:03:52.956Z",
       "category": null,
       "welshGlosses": [
         "Transport",
@@ -146,7 +147,7 @@
       "url": "https://golwg.360.cymru/newyddion/iaith/2210803-ymchwilio-diystyriaeth-gymraeg-argymhellion?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=eOsA57op",
       "pubDate": "Fri, 27 Nov 2026 15:19:18 +0000",
       "feedPosition": 5,
-      "fetchedAt": "2026-11-29T15:27:40.461Z",
+      "fetchedAt": "2026-11-30T00:03:52.956Z",
       "category": null,
       "welshGlosses": [
         "Research",
@@ -188,11 +189,11 @@
     {
       "guid": "https://golwg.360.cymru/?p=2210787",
       "welsh": "Cau adeilad preswyl Neuadd JMJ “yn achosi pryder sylweddol” i gymuned Gymraeg Prifysgol Bangor",
-      "english": "The closure of the JMJ Hall residential building is \"causing significant concern\" to the Welsh community at Bangor University",
+      "english": "The closure of the JMJ Hall residential building is “causing significant concern” to Bangor University's Welsh community",
       "url": "https://golwg.360.cymru/newyddion/addysg/2210787-adeilad-preswyl-neuadd-achosi-pryder-sylweddol?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=nAs2yePM",
       "pubDate": "Fri, 27 Nov 2026 12:06:36 +0000",
       "feedPosition": 6,
-      "fetchedAt": "2026-11-29T15:27:40.461Z",
+      "fetchedAt": "2026-11-30T00:03:52.956Z",
       "category": null,
       "welshGlosses": [
         "Close",
@@ -224,22 +225,20 @@
         "arwyddocaol",
         "pryder",
         "i",
-        "'r",
-        "Cymraeg",
-        "cymuned",
-        "am",
         "Bangor:",
-        ""
+        "Y Brifysgol",
+        "Cymraeg",
+        "cymuned"
       ]
     },
     {
       "guid": "https://golwg.360.cymru/?p=2210778",
       "welsh": "Joe Martin yn cymryd camau cyfreithiol dros waharddiad y Senedd",
-      "english": "Joe Martin takes legal action over the Senedd ban",
+      "english": "Joe Martin takes legal action over Senedd ban",
       "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2210778-martin-cymryd-camau-cyfreithiol-dros-waharddiad?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=0psg1Pda",
       "pubDate": "Fri, 27 Nov 2026 11:27:23 +0000",
       "feedPosition": 7,
-      "fetchedAt": "2026-11-29T15:27:40.461Z",
+      "fetchedAt": "2026-11-30T00:03:52.956Z",
       "category": null,
       "welshGlosses": [
         "Joe",
@@ -260,7 +259,6 @@
         "Cyfraith",
         "gweithred",
         "dros",
-        "'r",
         "Y Senedd",
         "Atal"
       ]
@@ -272,17 +270,17 @@
       "url": "https://golwg.360.cymru/newyddion/rhyngwladol/2210758-ewropa-24?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=R7swpOj1",
       "pubDate": "Fri, 27 Nov 2026 10:20:35 +0000",
       "feedPosition": 8,
-      "fetchedAt": "2026-11-29T15:27:40.461Z",
+      "fetchedAt": "2026-11-30T00:03:52.956Z",
       "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2210761",
       "welsh": "Wrecsam yn croesawu’r beirniaid mewn carreg filltir hanesyddol i’w chais am Ddinas Diwylliant y DU",
-      "english": "Wrexham welcomes the judges at a historic milestone in its bid to become UK City of Culture",
+      "english": "Wrexham welcomes the judges at a historic milestone in its bid to become the UK City of Culture",
       "url": "https://golwg.360.cymru/newyddion/cymru/2210761-wrecsam-croesawu-beirniaid-mewn-carreg-filltir?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=LPs8DAMG",
       "pubDate": "Fri, 27 Nov 2026 09:00:45 +0000",
       "feedPosition": 9,
-      "fetchedAt": "2026-11-29T15:27:40.461Z",
+      "fetchedAt": "2026-11-30T00:03:52.956Z",
       "category": null
     },
     {
@@ -292,17 +290,17 @@
       "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2210736-llythyr-andy-burnham-cadarnhau-whitehall-credu?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=eOsA5725",
       "pubDate": "Thu, 26 Nov 2026 16:22:16 +0000",
       "feedPosition": 10,
-      "fetchedAt": "2026-11-29T15:27:40.461Z",
+      "fetchedAt": "2026-11-30T00:03:52.956Z",
       "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2210742",
       "welsh": "Arweinydd Cyngor Gwynedd: ‘Diffyg ariannol cynghorau sir Cymru’n anferth ac yn frawychus’",
-      "english": "Leader of Gwynedd Council: ‘The financial shortfall of Welsh county councils is huge and alarming’",
+      "english": "Leader of Gwynedd Council: ‘The financial shortfall of Welsh county councils is enormous and alarming’",
       "url": "https://golwg.360.cymru/newyddion/2210742-arweinydd-cyngor-gwynedd-diffyg-ariannol-cynghorau?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=27sdLw0A",
       "pubDate": "Thu, 26 Nov 2026 15:56:54 +0000",
       "feedPosition": 11,
-      "fetchedAt": "2026-11-29T15:27:40.461Z",
+      "fetchedAt": "2026-11-30T00:03:52.956Z",
       "category": null
     },
     {
@@ -312,7 +310,7 @@
       "url": "https://golwg.360.cymru/newyddion/iechyd/2210728-cyfleuster-newydd-nghasnewydd-trawsnewid-mynediad?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=18sr7RDY",
       "pubDate": "Thu, 26 Nov 2026 13:09:17 +0000",
       "feedPosition": 12,
-      "fetchedAt": "2026-11-29T15:27:40.461Z",
+      "fetchedAt": "2026-11-30T00:03:52.956Z",
       "category": null
     },
     {
@@ -322,7 +320,7 @@
       "url": "https://golwg.360.cymru/newyddion/cymru/2210648-miliwn-ymchwilio-economi-cymru?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=GpsLEY4r",
       "pubDate": "Thu, 26 Nov 2026 07:01:31 +0000",
       "feedPosition": 13,
-      "fetchedAt": "2026-11-29T15:27:40.461Z",
+      "fetchedAt": "2026-11-30T00:03:52.956Z",
       "category": null
     },
     {
@@ -332,7 +330,7 @@
       "url": "https://golwg.360.cymru/newyddion/amgylchedd/2210659-galw-i-wrthwynebu?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=W0sDR2e7",
       "pubDate": "Wed, 25 Nov 2026 17:38:57 +0000",
       "feedPosition": 14,
-      "fetchedAt": "2026-11-29T15:27:40.461Z",
+      "fetchedAt": "2026-11-30T00:03:52.956Z",
       "category": null
     },
     {
@@ -342,7 +340,7 @@
       "url": "https://golwg.360.cymru/newyddion/addysg/2210652-pryder-effaith-streiciau-athrawon-ddisgyblion?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=nAs2yeWY",
       "pubDate": "Wed, 25 Nov 2026 16:33:33 +0000",
       "feedPosition": 15,
-      "fetchedAt": "2026-11-29T15:27:40.461Z",
+      "fetchedAt": "2026-11-30T00:03:52.956Z",
       "category": null
     },
     {
@@ -352,9 +350,9 @@
       "url": "https://golwg.360.cymru/newyddion/cymru/2210634-hwb-ir-ymgych?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=gnspd50d",
       "pubDate": "Wed, 25 Nov 2026 14:09:17 +0000",
       "feedPosition": 16,
-      "fetchedAt": "2026-11-29T15:27:40.461Z",
+      "fetchedAt": "2026-11-30T00:03:52.956Z",
       "category": null
     }
   ],
-  "generatedAt": "2026-11-29T15:27:40.461Z"
+  "generatedAt": "2026-11-30T00:03:52.956Z"
 }
