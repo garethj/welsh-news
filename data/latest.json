@@ -1,14 +1,127 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "headlines": [
+    {
+      "guid": "https://golwg.360.cymru/?p=2210956",
+      "welsh": "Menter gymunedol Y Tŵr yn croesawu ymgynghoriad Llywodraeth Cymru ar yr hawl i brynu",
+      "english": "The Tower community enterprise welcomes the Welsh Government's consultation on the right to buy",
+      "url": "https://golwg.360.cymru/newyddion/arian-a-busnes/2210956-menter-gymunedol-croesawu-ymgynghoriad-llywodraeth?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=J0sGPEW2",
+      "pubDate": "Tue, 01 Dec 2026 08:01:03 +0000",
+      "feedPosition": 0,
+      "fetchedAt": "2026-12-01T09:54:09.510Z",
+      "category": null,
+      "welshGlosses": [
+        "Enterprise",
+        "community",
+        "the",
+        "Tower",
+        "in",
+        "welcome",
+        "Consultation",
+        "Governing",
+        "Wales",
+        "on",
+        "the",
+        "right",
+        "to",
+        "buy"
+      ],
+      "englishGlosses": [
+        "Y",
+        "Tŵr",
+        "cymuned",
+        "Menter",
+        "yn croesawu",
+        "'r",
+        "Cymraeg",
+        "Y Llywodraeth",
+        "Ymgynghoriad",
+        "ar",
+        "'r",
+        "de",
+        "i",
+        "prynu"
+      ]
+    },
+    {
+      "guid": "https://golwg.360.cymru/?p=2210972",
+      "welsh": "Fframwaith buddsoddi yn y diwydiant arfau ‘ddim yn mynd yn ddigon pell’",
+      "english": "The framework for investment in the arms industry ‘does not go far enough’",
+      "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2210972-fframwaith-buddsoddi-diwydiant-arfau-ddim-mynd?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=eOsA57ll",
+      "pubDate": "Tue, 01 Dec 2026 07:47:45 +0000",
+      "feedPosition": 1,
+      "fetchedAt": "2026-12-01T09:54:09.510Z",
+      "category": null,
+      "welshGlosses": [
+        "Framework",
+        "Invest",
+        "in",
+        "the",
+        "Industry",
+        "weapons",
+        "not",
+        "in",
+        "",
+        "in",
+        "enough",
+        "far"
+      ],
+      "englishGlosses": [
+        "Y",
+        "Fframwaith",
+        "am",
+        "Buddsoddiad",
+        "yn",
+        "'r",
+        "Breichiau",
+        "Diwydiant",
+        "yn",
+        "ddim",
+        "Mynd",
+        "pell",
+        "digon"
+      ]
+    },
+    {
+      "guid": "https://golwg.360.cymru/?p=2210925",
+      "welsh": "Miliwn a Mwy: Gweledigaeth newydd i’r Gymraeg",
+      "english": "One Million and More: A new vision for the Welsh language",
+      "url": "https://golwg.360.cymru/newyddion/2210925-miliwn-gweledigaeth-newydd-gymraeg?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=oDs4WnR7",
+      "pubDate": "Tue, 01 Dec 2026 07:01:00 +0000",
+      "feedPosition": 2,
+      "fetchedAt": "2026-12-01T09:54:09.510Z",
+      "category": null,
+      "welshGlosses": [
+        "million",
+        "and",
+        "More",
+        "vision",
+        "new",
+        "I",
+        "Welsh"
+      ],
+      "englishGlosses": [
+        "Un",
+        "miliwn",
+        "a",
+        "Mwy",
+        "A.",
+        "newydd",
+        "gweledigaeth",
+        "am",
+        "'r",
+        "Cymraeg",
+        ""
+      ]
+    },
     {
       "guid": "https://golwg.360.cymru/?p=2210918",
       "welsh": "Cyhuddo Llywodraeth Cymru o ‘beryglu diogelwch cenedlaethol’",
       "english": "The Welsh Government accused of ‘endangering national security’",
       "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2210918-cyhuddo-llywodraeth-cymru-beryglu-diogelwch?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=Y0s0WALR",
       "pubDate": "Mon, 30 Nov 2026 15:34:07 +0000",
-      "feedPosition": 0,
-      "fetchedAt": "2026-11-30T19:00:04.171Z",
+      "feedPosition": 3,
+      "fetchedAt": "2026-12-01T09:54:09.510Z",
       "category": null,
       "welshGlosses": [
         "accuse",
@@ -36,8 +149,8 @@
       "english": "Will Pontypridd be the United Kingdom's first City of Culture?",
       "url": "https://golwg.360.cymru/newyddion/cymru/2210923-pontypridd-fydd-tref-ddiwylliant-gynta-deyrnas?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=OysPl3ND",
       "pubDate": "Mon, 30 Nov 2026 15:03:49 +0000",
-      "feedPosition": 1,
-      "fetchedAt": "2026-11-30T19:00:04.171Z",
+      "feedPosition": 4,
+      "fetchedAt": "2026-12-01T09:54:09.510Z",
       "category": null,
       "welshGlosses": [
         "is it...?",
@@ -68,8 +181,8 @@
       "english": "Flood warning in the south and central regions",
       "url": "https://golwg.360.cymru/newyddion/cymru/2210920-rhybudd-lifogydd-canolbarth-2?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=AOsR07OD",
       "pubDate": "Mon, 30 Nov 2026 14:15:58 +0000",
-      "feedPosition": 2,
-      "fetchedAt": "2026-11-30T19:00:04.171Z",
+      "feedPosition": 5,
+      "fetchedAt": "2026-12-01T09:54:09.510Z",
       "category": null,
       "welshGlosses": [
         "Alert",
@@ -95,11 +208,11 @@
     {
       "guid": "https://golwg.360.cymru/?p=2210790",
       "welsh": "“Mae’n amlwg nad yw Andy Burnham yn gwrando ar y dystiolaeth”",
-      "english": "“It's obvious that Andy Burnham isn't listening to the evidence”",
+      "english": "“It's obvious that Andy Burnham isn't listening to the evidence.”",
       "url": "https://golwg.360.cymru/newyddion/2210790-amlwg-andy-burnham-gwrando-dystiolaeth?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=oDs4WnEn",
       "pubDate": "Mon, 30 Nov 2026 13:15:46 +0000",
-      "feedPosition": 3,
-      "fetchedAt": "2026-11-30T19:00:04.171Z",
+      "feedPosition": 6,
+      "fetchedAt": "2026-12-01T09:54:09.510Z",
       "category": null,
       "welshGlosses": [
         "It is a",
@@ -133,8 +246,8 @@
       "english": "“Extremely positive response” after the first few weeks of the Kyffin Experience",
       "url": "https://golwg.360.cymru/newyddion/2210902-ymateb-hynod-hynod-bositif-wedi-wythnosau-cyntaf?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=aAsMa344",
       "pubDate": "Mon, 30 Nov 2026 12:40:40 +0000",
-      "feedPosition": 4,
-      "fetchedAt": "2026-11-30T19:00:04.171Z",
+      "feedPosition": 7,
+      "fetchedAt": "2026-12-01T09:54:09.510Z",
       "category": null,
       "welshGlosses": [
         "Reply",
@@ -148,7 +261,7 @@
         "Kyffin"
       ],
       "englishGlosses": [
-        "Yn fawr iawn",
+        "Yn eithriadol",
         "cadarnhaol",
         "Ateb",
         "Wedi",
@@ -168,36 +281,18 @@
       "english": "Launch of the Dai Jones Llanilar Memorial Award",
       "url": "https://golwg.360.cymru/newyddion/cefn-gwlad/2210894-lansio-gwobr-goffa-jones-llanilar?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=W0sDR2PG",
       "pubDate": "Mon, 30 Nov 2026 11:54:28 +0000",
-      "feedPosition": 5,
-      "fetchedAt": "2026-11-30T19:00:04.171Z",
-      "category": null,
-      "welshGlosses": [
-        "Launch",
-        "reward",
-        "Memorial",
-        "Dai",
-        "Jones",
-        "Llanilar"
-      ],
-      "englishGlosses": [
-        "Lansio",
-        "o",
-        "'r",
-        "dai'own",
-        "Sion Jones",
-        "Llanilar",
-        "Cofeb",
-        "Dyfarnu"
-      ]
+      "feedPosition": 8,
+      "fetchedAt": "2026-12-01T09:54:09.510Z",
+      "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2210869",
       "welsh": "Cefnu ar ddeddfwriaeth i ddileu arglwyddiaeth Peter Mandelson yn “sarhau” dioddefwyr",
-      "english": "Turning our backs on legislation to abolish Peter Mandelson's lordship is “insulting” to victims",
+      "english": "Turning one's back on legislation to abolish Peter Mandelson's lordship is “insulting” to victims",
       "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2210869-cefnu-ddeddfwriaeth-ddileu-arglwyddiaeth-peter?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=aAsMa3Eg",
       "pubDate": "Mon, 30 Nov 2026 09:48:27 +0000",
-      "feedPosition": 6,
-      "fetchedAt": "2026-11-30T19:00:04.171Z",
+      "feedPosition": 9,
+      "fetchedAt": "2026-12-01T09:54:09.510Z",
       "category": null
     },
     {
@@ -206,66 +301,19 @@
       "english": "Me and my Grandma",
       "url": "https://golwg.360.cymru/newyddion/cymru/2210681-nghi-41?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=l1sroBnr",
       "pubDate": "Sat, 28 Nov 2026 07:22:13 +0000",
-      "feedPosition": 0,
-      "fetchedAt": "2026-11-30T00:03:52.956Z",
-      "category": null,
-      "welshGlosses": [
-        "Me",
-        "and",
-        "my",
-        "Me"
-      ],
-      "englishGlosses": [
-        ".",
-        "a",
-        "fy",
-        ""
-      ]
+      "feedPosition": 10,
+      "fetchedAt": "2026-12-01T09:54:09.510Z",
+      "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2210828",
       "welsh": "“Cymaint o botensial” gan Ynys Enlli o hyd, bron i 50 mlynedd ers sefydlu’r Ymddiriedolaeth",
-      "english": "“So much potential” still exists on Bardsey Island, almost 50 years after the Trust was established",
+      "english": "“So much potential” still on Bardsey Island, almost 50 years after the Trust was established",
       "url": "https://golwg.360.cymru/newyddion/amgylchedd/2210828-cymaint-botensial-ynys-enlli-bron-mlynedd-sefydlu?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=LPs8DArj",
       "pubDate": "Fri, 27 Nov 2026 17:27:47 +0000",
-      "feedPosition": 1,
-      "fetchedAt": "2026-11-30T00:03:52.956Z",
-      "category": null,
-      "welshGlosses": [
-        "“So many?”",
-        "of",
-        "potential",
-        "by",
-        "Island",
-        "Bardsey Island",
-        "of",
-        "Length",
-        "Breast",
-        "to",
-        "50%",
-        "years",
-        "Since",
-        "establish the",
-        "Trust"
-      ],
-      "englishGlosses": [
-        "Felly",
-        "Llawer",
-        "posibl",
-        "o hyd",
-        "bodoli",
-        "ar",
-        "Ynys Enlli",
-        "Ynys",
-        "Bron",
-        "50%",
-        "blynedd",
-        "Wedi",
-        "'r",
-        "Ymddiriedaeth",
-        "roedd",
-        "wedi'i sefydlu"
-      ]
+      "feedPosition": 11,
+      "fetchedAt": "2026-12-01T09:54:09.510Z",
+      "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2210831",
@@ -273,26 +321,9 @@
       "english": "Gaza dress in the Temple of Peace",
       "url": "https://golwg.360.cymru/newyddion/cymru/2210831-ffrog-gaza-deml-heddwch?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=E5sGDRal",
       "pubDate": "Fri, 27 Nov 2026 17:18:05 +0000",
-      "feedPosition": 2,
-      "fetchedAt": "2026-11-30T00:03:52.956Z",
-      "category": null,
-      "welshGlosses": [
-        "Dress",
-        "Gaza",
-        "in",
-        "the",
-        "Temple",
-        "Peace"
-      ],
-      "englishGlosses": [
-        "Gaza",
-        "Ffrog",
-        "yn",
-        "'r",
-        "Teml",
-        "o",
-        "Heddwch"
-      ]
+      "feedPosition": 12,
+      "fetchedAt": "2026-12-01T09:54:09.510Z",
+      "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2210815",
@@ -300,24 +331,9 @@
       "english": "UK-EU Agreement: \"Cost-cutting\" Bill",
       "url": "https://golwg.360.cymru/newyddion/rhyngwladol/2210815-cytundeb-torri-costau?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=l1sroBjg",
       "pubDate": "Fri, 27 Nov 2026 16:59:46 +0000",
-      "feedPosition": 3,
-      "fetchedAt": "2026-11-30T00:03:52.956Z",
-      "category": null,
-      "welshGlosses": [
-        "Treaty",
-        "Black",
-        "and indemnities and the",
-        "EU",
-        "bill",
-        "cut",
-        "costs"
-      ],
-      "englishGlosses": [
-        "Y DU-Yr UE",
-        "gyt",
-        "Torri costau",
-        "bil"
-      ]
+      "feedPosition": 13,
+      "fetchedAt": "2026-12-01T09:54:09.510Z",
+      "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2210813",
@@ -325,19 +341,9 @@
       "english": "Tyson Cymru Transport!",
       "url": "https://golwg.360.cymru/newyddion/cymru/2210813-trafnidiaeth-tyson-cymru?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=8ysarEwp",
       "pubDate": "Fri, 27 Nov 2026 16:28:24 +0000",
-      "feedPosition": 4,
-      "fetchedAt": "2026-11-30T00:03:52.956Z",
-      "category": null,
-      "welshGlosses": [
-        "Transport",
-        "Tyson",
-        "Wales"
-      ],
-      "englishGlosses": [
-        "Tyson",
-        "Cymru ",
-        "Cludiant"
-      ]
+      "feedPosition": 14,
+      "fetchedAt": "2026-12-01T09:54:09.510Z",
+      "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2210803",
@@ -345,133 +351,10 @@
       "english": "Investigation into the disregard of the Welsh language following recommendations to merge Ceredigion's community and town councils",
       "url": "https://golwg.360.cymru/newyddion/iaith/2210803-ymchwilio-diystyriaeth-gymraeg-argymhellion?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=eOsA57op",
       "pubDate": "Fri, 27 Nov 2026 15:19:18 +0000",
-      "feedPosition": 5,
-      "fetchedAt": "2026-11-30T00:03:52.956Z",
-      "category": null,
-      "welshGlosses": [
-        "Research",
-        "to",
-        "negligence",
-        "O",
-        "Welsh",
-        "in",
-        "skill",
-        "competencies",
-        "to",
-        "one",
-        "councils",
-        "community",
-        "and",
-        "town",
-        "Cardiganshire"
-      ],
-      "englishGlosses": [
-        "Ymchwiliad",
-        "i mewn i",
-        "'r",
-        "anwybyddu",
-        "o",
-        "'r",
-        "Cymraeg",
-        "",
-        "dilynol",
-        "argymhellion",
-        "i",
-        "cyfuno",
-        "Ceredigion",
-        "cymuned",
-        "a",
-        "tref",
-        "cynghorau"
-      ]
-    },
-    {
-      "guid": "https://golwg.360.cymru/?p=2210787",
-      "welsh": "Cau adeilad preswyl Neuadd JMJ “yn achosi pryder sylweddol” i gymuned Gymraeg Prifysgol Bangor",
-      "english": "The closure of the JMJ Hall residential building is “causing significant concern” to Bangor University's Welsh community",
-      "url": "https://golwg.360.cymru/newyddion/addysg/2210787-adeilad-preswyl-neuadd-achosi-pryder-sylweddol?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=nAs2yePM",
-      "pubDate": "Fri, 27 Nov 2026 12:06:36 +0000",
-      "feedPosition": 6,
-      "fetchedAt": "2026-11-30T00:03:52.956Z",
-      "category": null,
-      "welshGlosses": [
-        "Close",
-        "Building",
-        "Residential",
-        "Hall",
-        "JMJ",
-        "in",
-        "cause",
-        "anxiety",
-        "cleddau",
-        "to",
-        "community",
-        "Welsh",
-        "Univ",
-        "Bangor:"
-      ],
-      "englishGlosses": [
-        "Y",
-        "cau",
-        "o",
-        "'r",
-        "JMJ",
-        "Neuadd",
-        "Preswyl",
-        "Adeilad",
-        "yw",
-        "yn achosi",
-        "arwyddocaol",
-        "pryder",
-        "i",
-        "Bangor:",
-        "Y Brifysgol",
-        "Cymraeg",
-        "cymuned"
-      ]
-    },
-    {
-      "guid": "https://golwg.360.cymru/?p=2210778",
-      "welsh": "Joe Martin yn cymryd camau cyfreithiol dros waharddiad y Senedd",
-      "english": "Joe Martin takes legal action over Senedd ban",
-      "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2210778-martin-cymryd-camau-cyfreithiol-dros-waharddiad?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=0psg1Pda",
-      "pubDate": "Fri, 27 Nov 2026 11:27:23 +0000",
-      "feedPosition": 7,
-      "fetchedAt": "2026-11-30T00:03:52.956Z",
-      "category": null,
-      "welshGlosses": [
-        "Joe",
-        "Martin of Tours",
-        "in",
-        "Take",
-        "Steps",
-        "legal",
-        "over",
-        "restraining order",
-        "the",
-        "Parliament"
-      ],
-      "englishGlosses": [
-        "Joe",
-        "Bele",
-        "yn cymryd",
-        "Cyfraith",
-        "gweithred",
-        "dros",
-        "Y Senedd",
-        "Atal"
-      ]
-    },
-    {
-      "guid": "https://golwg.360.cymru/?p=2210758",
-      "welsh": "Ewropa",
-      "english": "Europa",
-      "url": "https://golwg.360.cymru/newyddion/rhyngwladol/2210758-ewropa-24?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=R7swpOj1",
-      "pubDate": "Fri, 27 Nov 2026 10:20:35 +0000",
-      "feedPosition": 8,
-      "fetchedAt": "2026-11-30T00:03:52.956Z",
+      "feedPosition": 15,
+      "fetchedAt": "2026-12-01T09:54:09.510Z",
       "category": null
     }
   ],
-  "generatedAt": "2026-11-30T19:00:04.171Z"
+  "generatedAt": "2026-12-01T09:54:09.510Z"
 }
