@@ -2,6 +2,109 @@
   "date": "2026-12-05",
   "headlines": [
     {
+      "guid": "https://golwg.360.cymru/?p=2211236",
+      "welsh": "Fi a fy Nghi",
+      "english": "Me and my Grandma",
+      "url": "https://golwg.360.cymru/newyddion/cymru/2211236-nghi-42?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=MgsEL3g2",
+      "pubDate": "Sat, 05 Dec 2026 07:23:43 +0000",
+      "feedPosition": 0,
+      "fetchedAt": "2026-12-05T15:31:01.824Z",
+      "category": null,
+      "welshGlosses": [
+        "Me",
+        "and",
+        "my",
+        "Me"
+      ],
+      "englishGlosses": [
+        ".",
+        "a",
+        "fy",
+        ""
+      ]
+    },
+    {
+      "guid": "https://golwg.360.cymru/?p=2211309",
+      "welsh": "Ysgol Gymraeg De Caerdydd: Prynu tir Llywodraeth Cymru yn un o’r opsiynau fydd Cyngor Caerdydd yn eu hystyried",
+      "english": "South Cardiff Welsh School: Purchasing Welsh Government land is one of the options Cardiff Council will consider",
+      "url": "https://golwg.360.cymru/newyddion/addysg/2211309-ysgol-gymraeg-caerdydd-prynu-llywodraeth-cymru?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=7ds2O5rB",
+      "pubDate": "Sat, 05 Dec 2026 01:50:28 +0000",
+      "feedPosition": 1,
+      "fetchedAt": "2026-12-05T15:31:01.824Z",
+      "category": null,
+      "welshGlosses": [
+        "School",
+        "Welsh",
+        "Right",
+        "Cardiff",
+        "Buy",
+        "spot area",
+        "Governing",
+        "Wales",
+        "in",
+        "one",
+        "O",
+        "FLAGS",
+        "will be",
+        "Advice",
+        "Cardiff",
+        "in",
+        "their",
+        "consider"
+      ],
+      "englishGlosses": [
+        "De",
+        "",
+        "Cymraeg",
+        "Term",
+        "Prynu",
+        "Cymraeg",
+        "Cymru",
+        "Tir",
+        "yw",
+        "un",
+        "o",
+        "'r",
+        "dewisiadau",
+        "",
+        "Y Cyngor",
+        "Will.",
+        "pwyllo"
+      ]
+    },
+    {
+      "guid": "https://golwg.360.cymru/?p=2211303",
+      "welsh": "Gwirfoddolwyr yn helpu i adfer “cynefin arbennig” Mawndiroedd Eifionydd",
+      "english": "Volunteers help restore the \"special habitat\" of Eifionydd Moors",
+      "url": "https://golwg.360.cymru/newyddion/amgylchedd/2211303-gwirfoddolwyr-helpu-adfer-cynefin-arbennig?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=MgsEL3PD",
+      "pubDate": "Sat, 05 Dec 2026 01:47:53 +0000",
+      "feedPosition": 2,
+      "fetchedAt": "2026-12-05T15:31:01.824Z",
+      "category": null,
+      "welshGlosses": [
+        "Volunteers",
+        "in",
+        "help me today",
+        "to",
+        "Recovery",
+        "habitat",
+        "special",
+        "Peatlands",
+        "Eifionydd"
+      ],
+      "englishGlosses": [
+        "Gwirfoddolwyr",
+        "cymorth",
+        "Adfer",
+        "'r",
+        "arbennig",
+        "ymyrryd",
+        "o",
+        "Eifionydd",
+        "Mwriaid"
+      ]
+    },
+    {
       "guid": "https://golwg.360.cymru/?p=2211292",
       "welsh": "Archwilio’r ffordd ymlaen i allu ailagor Coleg Llanymddyfri",
       "english": "Exploring the way forward to reopen Llandovery College",
@@ -364,47 +467,7 @@
       "feedPosition": 15,
       "fetchedAt": "2026-12-05T00:53:49.134Z",
       "category": null
-    },
-    {
-      "guid": "https://golwg.360.cymru/?p=2211139",
-      "welsh": "Cymru yng nghanol ffrae am ddiwygio addysg yn Lloegr",
-      "english": "Wales in the midst of a dispute over education reform in England",
-      "url": "https://golwg.360.cymru/newyddion/2211139-cymru-nghanol-ffrae-ddiwygio-addysg-lloegr?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=gnspd5Bj",
-      "pubDate": "Wed, 02 Dec 2026 16:15:29 +0000",
-      "feedPosition": 16,
-      "fetchedAt": "2026-12-05T00:53:49.134Z",
-      "category": null
-    },
-    {
-      "guid": "https://golwg.360.cymru/?p=2211129",
-      "welsh": "Llafur Cymru: ‘Ymrwymiadau gofal plant Plaid Cymru am arwain at doriadau difrifol i’r cynllun bwndeli babi’",
-      "english": "Welsh Labour: ‘Plaid Cymru's childcare commitments could lead to serious cuts to the baby bundle scheme’",
-      "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2211129-llafur-cymru-ymrwymiadau-gofal-plant-plaid-cymru?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=ynsdeG1R",
-      "pubDate": "Wed, 02 Dec 2026 13:29:13 +0000",
-      "feedPosition": 17,
-      "fetchedAt": "2026-12-05T00:53:49.134Z",
-      "category": null
-    },
-    {
-      "guid": "https://golwg.360.cymru/?p=2211120",
-      "welsh": "Ailbwysleisio ymrwymiad Plaid Cymru i ffermwyr, cymunedau gwledig a’r sector amaeth",
-      "english": "Reiterating Plaid Cymru's commitment to farmers, rural communities and the agricultural sector",
-      "url": "https://golwg.360.cymru/newyddion/cefn-gwlad/2211120-ailbwysleisio-ymrwymiad-plaid-cymru-ffermwyr?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=Y0s0WAjE",
-      "pubDate": "Wed, 02 Dec 2026 11:30:01 +0000",
-      "feedPosition": 18,
-      "fetchedAt": "2026-12-05T00:53:49.134Z",
-      "category": null
-    },
-    {
-      "guid": "https://golwg.360.cymru/?p=2211109",
-      "welsh": "Arweinydd newydd Democratiaid Rhyddfrydol Cymru am ganolbwyntio ar economi Cymru o’i sedd yn San Steffan",
-      "english": "The new leader of the Welsh Liberal Democrats for focusing on the Welsh economy from his seat in Westminster",
-      "url": "https://golwg.360.cymru/newyddion/2211109-arweinydd-newydd-democratiaid-rhyddfrydol?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=3Ms0N57d",
-      "pubDate": "Wed, 02 Dec 2026 10:41:28 +0000",
-      "feedPosition": 19,
-      "fetchedAt": "2026-12-05T00:53:49.134Z",
-      "category": null
     }
   ],
-  "generatedAt": "2026-12-05T00:53:49.134Z"
+  "generatedAt": "2026-12-05T15:31:01.824Z"
 }
