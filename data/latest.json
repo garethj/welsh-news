@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "headlines": [
     {
       "guid": "https://golwg.360.cymru/?p=2211292",
@@ -8,7 +8,7 @@
       "url": "https://golwg.360.cymru/newyddion/addysg/2211292-archwilio-ffordd-ymlaen-allu-ailagor-coleg?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=nAs2yero",
       "pubDate": "Fri, 04 Dec 2026 14:12:35 +0000",
       "feedPosition": 0,
-      "fetchedAt": "2026-12-04T17:53:54.031Z",
+      "fetchedAt": "2026-12-05T00:53:49.134Z",
       "category": null,
       "welshGlosses": [
         "Explore the",
@@ -38,7 +38,7 @@
       "url": "https://golwg.360.cymru/newyddion/2211282-gwastraffu-arian-wrth-llywodraeth-ddatgelu-bydd?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=pgseGA18",
       "pubDate": "Fri, 04 Dec 2026 13:58:06 +0000",
       "feedPosition": 1,
-      "fetchedAt": "2026-12-04T17:53:54.031Z",
+      "fetchedAt": "2026-12-05T00:53:49.134Z",
       "category": null,
       "welshGlosses": [
         "Waste",
@@ -56,7 +56,7 @@
         "in",
         "dirwyn",
         "to",
-        "male",
+        "head",
         "in",
         "early"
       ],
@@ -85,7 +85,7 @@
       "url": "https://golwg.360.cymru/newyddion/2211281-buddsoddi-genhedlaeth-nesaf-weithwyr-treftadaeth?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=27sdLwpr",
       "pubDate": "Fri, 04 Dec 2026 13:54:15 +0000",
       "feedPosition": 2,
-      "fetchedAt": "2026-12-04T17:53:54.031Z",
+      "fetchedAt": "2026-12-05T00:53:49.134Z",
       "category": null,
       "welshGlosses": [
         "Invest",
@@ -117,7 +117,7 @@
       "url": "https://golwg.360.cymru/newyddion/arian-a-busnes/2211277-llywodraeth-plaid-cymru-ymateb-broblemau-heddiw?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=50s0lJ3w",
       "pubDate": "Fri, 04 Dec 2026 11:20:20 +0000",
       "feedPosition": 3,
-      "fetchedAt": "2026-12-04T17:53:54.031Z",
+      "fetchedAt": "2026-12-05T00:53:49.134Z",
       "category": null,
       "welshGlosses": [
         "Governing",
@@ -161,11 +161,11 @@
     {
       "guid": "https://golwg.360.cymru/?p=2211253",
       "welsh": "Peryglon pibellau dŵr dros y gaeaf",
-      "english": "Risks of water pipes during winter",
+      "english": "Dangers of water pipes during winter",
       "url": "https://golwg.360.cymru/newyddion/cymru/2211253-peryglon-pibellau-dros-gaeaf?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=l1sroBdR",
       "pubDate": "Fri, 04 Dec 2026 10:38:35 +0000",
       "feedPosition": 4,
-      "fetchedAt": "2026-12-04T17:53:54.031Z",
+      "fetchedAt": "2026-12-05T00:53:49.134Z",
       "category": null,
       "welshGlosses": [
         "Hazards",
@@ -176,7 +176,7 @@
         "winter"
       ],
       "englishGlosses": [
-        "Risgiau",
+        "Peryglon",
         "o",
         "dwr",
         "Comment",
@@ -187,11 +187,11 @@
     {
       "guid": "https://golwg.360.cymru/?p=2211258",
       "welsh": "Sêl bendith i droi Ysgol Llanhari yn ysgol 3-19 oed",
-      "english": "Seal of approval to turn Llanhari School into a 3–19-year-old school",
+      "english": "Approval to convert Llanhari School into a 3–19-year-old school",
       "url": "https://golwg.360.cymru/newyddion/addysg/2211258-bendith-droi-ysgol-llanhari-ysgol?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=nAs2yedo",
       "pubDate": "Fri, 04 Dec 2026 10:32:46 +0000",
       "feedPosition": 5,
-      "fetchedAt": "2026-12-04T17:53:54.031Z",
+      "fetchedAt": "2026-12-05T00:53:49.134Z",
       "category": null,
       "welshGlosses": [
         "Seal",
@@ -206,11 +206,9 @@
         "age"
       ],
       "englishGlosses": [
-        "morlo",
-        "o",
-        "cymeradwyaeth",
+        "Cymeradwyaeth",
         "i",
-        "troi",
+        "Trosi",
         "Llanhari",
         "Term",
         "i mewn i",
@@ -223,28 +221,55 @@
     {
       "guid": "https://golwg.360.cymru/?p=2211217",
       "welsh": "Ymgyrchwyr yn erbyn gwastraff gwenwynig yn cyhuddo Llywodraeth Cymru o fod yn “llwfr”",
-      "english": "Anti-toxic waste campaigners accuse Welsh Government of being “negligent”",
+      "english": "Anti-toxic waste campaigners accuse the Welsh Government of being “negligent”",
       "url": "https://golwg.360.cymru/newyddion/2211217-ymgyrchwyr-erbyn-gwastraff-gwenwynig-cyhuddo?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=8ysarE00",
       "pubDate": "Fri, 04 Dec 2026 09:59:57 +0000",
       "feedPosition": 6,
-      "fetchedAt": "2026-12-04T17:53:54.031Z",
-      "category": null
+      "fetchedAt": "2026-12-05T00:53:49.134Z",
+      "category": null,
+      "welshGlosses": [
+        "Campaigners",
+        "in",
+        "b",
+        "Waste.",
+        "poisend",
+        "in",
+        "accuse",
+        "Governing",
+        "Wales",
+        "of",
+        "to be",
+        "in",
+        "broad"
+      ],
+      "englishGlosses": [
+        "Gwrth-wenwyn",
+        "gwastraff",
+        "ymgyrchwyr",
+        "cyhuddo",
+        "'r",
+        "Cymraeg",
+        "Cymru",
+        "o",
+        "bod yn",
+        "esgeulusol"
+      ]
     },
     {
       "guid": "https://golwg.360.cymru/?p=2211225",
-      "welsh": "Rhybudd am gostau ynni “anghynaladwy” i fusnesau Cymru",
+      "welsh": "Rhybudd am gostau ynni “anghynaliadwy” i fusnesau Cymru",
       "english": "Warning about “unsustainable” energy costs for Welsh businesses",
       "url": "https://golwg.360.cymru/newyddion/2211225-rhybudd-gostau-ynni-anghynaladwy-fusnesau-cymru?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=J0sGPEjG",
       "pubDate": "Fri, 04 Dec 2026 07:01:24 +0000",
-      "feedPosition": 0,
-      "fetchedAt": "2026-12-04T08:43:58.245Z",
+      "feedPosition": 7,
+      "fetchedAt": "2026-12-05T00:53:49.134Z",
       "category": null,
       "welshGlosses": [
         "Alert",
         "for",
         "costs",
         "Energy",
-        "untenable",
+        "unsustainable",
         "to",
         "businesses",
         "Wales"
@@ -266,39 +291,9 @@
       "english": "Welsh Language Standards: The first-ever penalty imposed on a local authority by the Commissioner",
       "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2211247-safonau-gymraeg-gosb-gyntaf-erioed-awdurdod-lleol?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=27sdLwAr",
       "pubDate": "Thu, 03 Dec 2026 22:29:00 +0000",
-      "feedPosition": 1,
-      "fetchedAt": "2026-12-04T08:43:58.245Z",
-      "category": null,
-      "welshGlosses": [
-        "Standards of the",
-        "Welsh",
-        "the",
-        "penalty",
-        "first",
-        "ever",
-        "to",
-        "authority",
-        "local",
-        "by",
-        "the",
-        "Commissioner"
-      ],
-      "englishGlosses": [
-        "Cymraeg",
-        "",
-        "Safonau",
-        "Y",
-        "y tro cyntaf erioed",
-        "cosb",
-        "wedi'i osod",
-        "ar",
-        "a.",
-        "lleol",
-        "awdurdod",
-        "gan",
-        "'r",
-        "Comisiynydd"
-      ]
+      "feedPosition": 8,
+      "fetchedAt": "2026-12-05T00:53:49.134Z",
+      "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2211213",
@@ -306,36 +301,9 @@
       "english": "Stephen Kinnock on devolution: “What matters is what works, not ideology”",
       "url": "https://golwg.360.cymru/newyddion/2211213-stephen-kinnock-ddatganoli-gweithio-bwysig-ideoleg?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=27sdLwOr",
       "pubDate": "Thu, 03 Dec 2026 18:20:13 +0000",
-      "feedPosition": 2,
-      "fetchedAt": "2026-12-04T08:43:58.245Z",
-      "category": null,
-      "welshGlosses": [
-        "Stephen",
-        "Kinnock",
-        "on",
-        "decentralize",
-        "the",
-        "An error occurred when trying to update activity ID #%s.",
-        "which is",
-        "work",
-        "which is",
-        "important",
-        "This link is not live-previewable.",
-        "Ideological"
-      ],
-      "englishGlosses": [
-        "St. Stephen",
-        "Kinnock",
-        "ar",
-        "Datganoli",
-        "Beth",
-        "faterion",
-        "yw",
-        "beth",
-        "Gwaith",
-        "ddim",
-        "Ideoleg"
-      ]
+      "feedPosition": 9,
+      "fetchedAt": "2026-12-05T00:53:49.134Z",
+      "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2211196",
@@ -343,129 +311,29 @@
       "english": "Joe Martin is moving closer to Restore Britain after publishing offensive messages, according to Reform sources",
       "url": "https://golwg.360.cymru/newyddion/2211196-martin-nesau-restore-britain-cyhoeddiad-negeseuon?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=ynsdeG5g",
       "pubDate": "Thu, 03 Dec 2026 12:30:02 +0000",
-      "feedPosition": 3,
-      "fetchedAt": "2026-12-04T08:43:58.245Z",
-      "category": null,
-      "welshGlosses": [
-        "Joe",
-        "Martin of Tours",
-        "in",
-        "until",
-        "towards",
-        "Restore",
-        "Britain",
-        "on",
-        "Trace",
-        "publish",
-        "messages",
-        "sarcastic",
-        "in",
-        "Trace",
-        "Sources:",
-        "Reform"
-      ],
-      "englishGlosses": [
-        "Joe",
-        "Bele",
-        "yw",
-        "Symud",
-        "yn agosach",
-        "i",
-        "Adfer",
-        "Prydain",
-        "Wedi",
-        "Cyhoeddi",
-        "tramgwyddus",
-        "",
-        "yn unol â",
-        "i",
-        "Diwygio",
-        "Tardd"
-      ]
+      "feedPosition": 10,
+      "fetchedAt": "2026-12-05T00:53:49.134Z",
+      "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2211181",
       "welsh": "Cyfrol newydd wedi’i hysbrydoli gan Rwydwaith Menywod Cymru yn dathlu hwyl a chwmnïaeth y fforwm",
-      "english": "A new volume inspired by the Women's Network of Wales celebrates the fun and camaraderie of the forum",
+      "english": "A new volume inspired by the Women's Network Wales celebrates the fun and camaraderie of the forum",
       "url": "https://golwg.360.cymru/newyddion/2211181-cyfrol-newydd-wedi-hysbrydoli-rwydwaith-menywod?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=pgseGArw",
       "pubDate": "Thu, 03 Dec 2026 11:32:41 +0000",
-      "feedPosition": 4,
-      "fetchedAt": "2026-12-04T08:43:58.245Z",
-      "category": null,
-      "welshGlosses": [
-        "vol",
-        "new",
-        "has been",
-        "inspire",
-        "by",
-        "network",
-        "Woman",
-        "Wales",
-        "in",
-        "celebrate",
-        "banter",
-        "and",
-        "company",
-        "the",
-        "forum"
-      ],
-      "englishGlosses": [
-        "A.",
-        "newydd",
-        "Sain",
-        "wedi'i ysbrydoli",
-        "gan",
-        "'r",
-        "Menywod",
-        "Rhwydwaith",
-        "o",
-        "Cymru",
-        "yn dathlu",
-        "'r",
-        "hwyl",
-        "a",
-        "cyfeillgarwch",
-        "o",
-        "'r",
-        "fforwm"
-      ]
+      "feedPosition": 11,
+      "fetchedAt": "2026-12-05T00:53:49.134Z",
+      "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2211182",
       "welsh": "Cyn-Arlywydd Catalwnia’n cyfarfod â chyn-arlywyddion ac aelodau ei gabinet",
-      "english": "The former President of Catalonia meets with former presidents and members of his cabinet",
+      "english": "Former President of Catalonia meets with former presidents and members of his cabinet",
       "url": "https://golwg.360.cymru/newyddion/rhyngwladol/2211182-arlywydd-catalwnia-cyfarfod-chyn-arlywyddion?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=0psg1P22",
       "pubDate": "Thu, 03 Dec 2026 11:17:10 +0000",
-      "feedPosition": 5,
-      "fetchedAt": "2026-12-04T08:43:58.245Z",
-      "category": null,
-      "welshGlosses": [
-        "Former President",
-        "Catalonia",
-        "meeting",
-        "To:",
-        "former presidents",
-        "and",
-        "members",
-        "his/her",
-        "cabinet"
-      ],
-      "englishGlosses": [
-        "Y",
-        "cyn",
-        "Arlywydd",
-        "o",
-        "Catalwnia",
-        "yn cwrdd â",
-        "gyda",
-        "cyn",
-        "Arlywydd",
-        "a",
-        "Aelodau",
-        "o",
-        "ei",
-        "caban"
-      ]
+      "feedPosition": 12,
+      "fetchedAt": "2026-12-05T00:53:49.134Z",
+      "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2211160",
@@ -473,26 +341,9 @@
       "english": "Valley Floods: Water “flowing everywhere”",
       "url": "https://golwg.360.cymru/newyddion/amgylchedd/2211160-llifogydd-aberogwr-llifo?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=47sNjEwo",
       "pubDate": "Thu, 03 Dec 2026 10:24:03 +0000",
-      "feedPosition": 6,
-      "fetchedAt": "2026-12-04T08:43:58.245Z",
-      "category": null,
-      "welshGlosses": [
-        "Flooding.",
-        "Ogmore Vale",
-        "Water",
-        "in",
-        "flow",
-        "to",
-        "every",
-        "Man"
-      ],
-      "englishGlosses": [
-        "Dyffryn",
-        "Llifogydd",
-        "Dŵr",
-        "yn llifo",
-        "Pobman"
-      ]
+      "feedPosition": 13,
+      "fetchedAt": "2026-12-05T00:53:49.134Z",
+      "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2211157",
@@ -500,22 +351,9 @@
       "english": "Erasmus+ returns to Wales",
       "url": "https://golwg.360.cymru/newyddion/addysg/2211157-erasmus-dychwelyd-gymru?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=nAs2yeA2",
       "pubDate": "Thu, 03 Dec 2026 09:50:57 +0000",
-      "feedPosition": 7,
-      "fetchedAt": "2026-12-04T08:43:58.245Z",
-      "category": null,
-      "welshGlosses": [
-        "<ph x=\"1\" type=\"2302\"/> <bpt i=\"2\" type=\"2303\" x=\"2\"/>Erasmus+:<ept i=\"2\"/>",
-        "in",
-        "Remove",
-        "to",
-        "Wales"
-      ],
-      "englishGlosses": [
-        "<ph x=\"1\" type=\"2302\"/> <bpt i=\"2\" type=\"2303\" x=\"2\"/>Erasmus+:<ept i=\"2\"/>",
-        "Dychwelwyd",
-        "i",
-        "Cymru"
-      ]
+      "feedPosition": 14,
+      "fetchedAt": "2026-12-05T00:53:49.134Z",
+      "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2211143",
@@ -523,18 +361,18 @@
       "english": "“Disgraceful decision” to close Llandovery College without informing staff",
       "url": "https://golwg.360.cymru/newyddion/addysg/2211143-penderfyniad-gwarthus-coleg-llanymddyfri-gwybod?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=3Ms0N5nd",
       "pubDate": "Thu, 03 Dec 2026 07:01:59 +0000",
-      "feedPosition": 8,
-      "fetchedAt": "2026-12-04T08:43:58.245Z",
+      "feedPosition": 15,
+      "fetchedAt": "2026-12-05T00:53:49.134Z",
       "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2211139",
       "welsh": "Cymru yng nghanol ffrae am ddiwygio addysg yn Lloegr",
-      "english": "Wales at the centre of a dispute over education reform in England",
+      "english": "Wales in the midst of a dispute over education reform in England",
       "url": "https://golwg.360.cymru/newyddion/2211139-cymru-nghanol-ffrae-ddiwygio-addysg-lloegr?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=gnspd5Bj",
       "pubDate": "Wed, 02 Dec 2026 16:15:29 +0000",
-      "feedPosition": 9,
-      "fetchedAt": "2026-12-04T08:43:58.245Z",
+      "feedPosition": 16,
+      "fetchedAt": "2026-12-05T00:53:49.134Z",
       "category": null
     },
     {
@@ -543,8 +381,8 @@
       "english": "Welsh Labour: ‘Plaid Cymru's childcare commitments could lead to serious cuts to the baby bundle scheme’",
       "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2211129-llafur-cymru-ymrwymiadau-gofal-plant-plaid-cymru?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=ynsdeG1R",
       "pubDate": "Wed, 02 Dec 2026 13:29:13 +0000",
-      "feedPosition": 10,
-      "fetchedAt": "2026-12-04T08:43:58.245Z",
+      "feedPosition": 17,
+      "fetchedAt": "2026-12-05T00:53:49.134Z",
       "category": null
     },
     {
@@ -553,8 +391,8 @@
       "english": "Reiterating Plaid Cymru's commitment to farmers, rural communities and the agricultural sector",
       "url": "https://golwg.360.cymru/newyddion/cefn-gwlad/2211120-ailbwysleisio-ymrwymiad-plaid-cymru-ffermwyr?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=Y0s0WAjE",
       "pubDate": "Wed, 02 Dec 2026 11:30:01 +0000",
-      "feedPosition": 11,
-      "fetchedAt": "2026-12-04T08:43:58.245Z",
+      "feedPosition": 18,
+      "fetchedAt": "2026-12-05T00:53:49.134Z",
       "category": null
     },
     {
@@ -563,10 +401,10 @@
       "english": "The new leader of the Welsh Liberal Democrats for focusing on the Welsh economy from his seat in Westminster",
       "url": "https://golwg.360.cymru/newyddion/2211109-arweinydd-newydd-democratiaid-rhyddfrydol?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=3Ms0N57d",
       "pubDate": "Wed, 02 Dec 2026 10:41:28 +0000",
-      "feedPosition": 12,
-      "fetchedAt": "2026-12-04T08:43:58.245Z",
+      "feedPosition": 19,
+      "fetchedAt": "2026-12-05T00:53:49.134Z",
       "category": null
     }
   ],
-  "generatedAt": "2026-12-04T17:53:54.031Z"
+  "generatedAt": "2026-12-05T00:53:49.134Z"
 }
