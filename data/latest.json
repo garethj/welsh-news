@@ -1,18 +1,40 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "headlines": [
+    {
+      "guid": "https://golwg.360.cymru/?p=2211766",
+      "welsh": "Fi a fy Nghi",
+      "english": "Me and my Grandma",
+      "url": "https://golwg.360.cymru/newyddion/cymru/2211766-nghi-43?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=47sNjDDJ",
+      "pubDate": "Sat, 12 Dec 2026 07:25:55 +0000",
+      "feedPosition": 0,
+      "fetchedAt": "2026-12-12T21:59:30.906Z",
+      "category": null,
+      "welshGlosses": [
+        "Me",
+        "and",
+        "my",
+        "Me"
+      ],
+      "englishGlosses": [
+        ".",
+        "a",
+        "fy",
+        ""
+      ]
+    },
     {
       "guid": "https://golwg.360.cymru/?p=2211753",
       "welsh": "Undeb prifathrawon yn cyhuddo Llywodraeth Cymru o siarad â dwy dafod",
       "english": "The headteachers' union accuses the Welsh Government of speaking with a forked tongue",
       "url": "https://golwg.360.cymru/newyddion/cymru/2211753-undeb-prifathrawon-cyhuddo-llywodraeth-cymru?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=pgseG55o",
       "pubDate": "Fri, 11 Dec 2026 15:42:05 +0000",
-      "feedPosition": 0,
-      "fetchedAt": "2026-12-11T23:19:04.156Z",
+      "feedPosition": 1,
+      "fetchedAt": "2026-12-12T21:59:30.906Z",
       "category": null,
       "welshGlosses": [
         "Union",
-        "principals",
+        "headteachers",
         "in",
         "accuse",
         "Governing",
@@ -45,8 +67,8 @@
       "english": "From the cruelty of war to friendship: a Welsh legacy in Japan",
       "url": "https://golwg.360.cymru/newyddion/rhyngwladol/2211734-greulondeb-rhyfel-gyfeillgarwch-etifeddiaeth-cymro?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=R7swpPP7",
       "pubDate": "Fri, 11 Dec 2026 13:56:56 +0000",
-      "feedPosition": 1,
-      "fetchedAt": "2026-12-11T23:19:04.156Z",
+      "feedPosition": 2,
+      "fetchedAt": "2026-12-12T21:59:30.906Z",
       "category": null,
       "welshGlosses": [
         "of",
@@ -80,8 +102,8 @@
       "english": "Plaid Cymru MS warns against using the private sector in the NHS",
       "url": "https://golwg.360.cymru/newyddion/cymru/2211723-plaid-cymru-rhybuddio-rhag-defnyddio-sector?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=jDsjOr5N",
       "pubDate": "Fri, 11 Dec 2026 12:30:37 +0000",
-      "feedPosition": 2,
-      "fetchedAt": "2026-12-11T23:19:04.156Z",
+      "feedPosition": 3,
+      "fetchedAt": "2026-12-12T21:59:30.906Z",
       "category": null,
       "welshGlosses": [
         "AS",
@@ -118,8 +140,8 @@
       "english": "‘The number of Welsh speakers will continue to decline – and that will be Plaid Cymru's legacy’",
       "url": "https://golwg.360.cymru/newyddion/2211706-cadw-syrthio-wneith-nifer-siaradwyr-cymraeg-dyna?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=E5sGDeR8",
       "pubDate": "Fri, 11 Dec 2026 10:09:33 +0000",
-      "feedPosition": 3,
-      "fetchedAt": "2026-12-11T23:19:04.156Z",
+      "feedPosition": 4,
+      "fetchedAt": "2026-12-12T21:59:30.906Z",
       "category": null,
       "welshGlosses": [
         "",
@@ -162,8 +184,8 @@
       "english": "Call for the rebuilding of Bangor University from the Welsh language upwards",
       "url": "https://golwg.360.cymru/newyddion/addysg/2211700-galw-ailadeiladu-prifysgol-bangor-gymraeg-fyny?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=R7swpPO7",
       "pubDate": "Fri, 11 Dec 2026 08:58:02 +0000",
-      "feedPosition": 4,
-      "fetchedAt": "2026-12-11T23:19:04.156Z",
+      "feedPosition": 5,
+      "fetchedAt": "2026-12-12T21:59:30.906Z",
       "category": null,
       "welshGlosses": [
         "Call",
@@ -197,8 +219,8 @@
       "english": "The University of South Wales confirms the merger of two senior roles with responsibility for the Welsh language",
       "url": "https://golwg.360.cymru/newyddion/addysg/2211669-prifysgol-cymru-cadarnhau-uwch-chyfrifoldeb-dros?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=W0sDRo4j",
       "pubDate": "Thu, 10 Dec 2026 17:43:42 +0000",
-      "feedPosition": 5,
-      "fetchedAt": "2026-12-11T23:19:04.156Z",
+      "feedPosition": 6,
+      "fetchedAt": "2026-12-12T21:59:30.906Z",
       "category": null,
       "welshGlosses": [
         "Univ",
@@ -243,8 +265,8 @@
       "english": "Stephen Kinnock “out of touch” in trying to protect his wife's interests in a technology company",
       "url": "https://golwg.360.cymru/newyddion/2211676-stephen-kinnock-allan-gysylltiad-wrth-geisio?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=wPs0aDW4",
       "pubDate": "Thu, 10 Dec 2026 17:38:34 +0000",
-      "feedPosition": 6,
-      "fetchedAt": "2026-12-11T23:19:04.156Z",
+      "feedPosition": 7,
+      "fetchedAt": "2026-12-12T21:59:30.906Z",
       "category": null,
       "welshGlosses": [
         "Stephen",
@@ -254,7 +276,7 @@
         "connection",
         "by",
         "try",
-        "protection",
+        "Defence",
         "his interests",
         "wife",
         "in",
@@ -270,7 +292,7 @@
         "yn",
         "yn ceisio",
         "i",
-        "amddiffyn",
+        "warchod",
         "ei",
         "gwraig",
         "buddiannau",
@@ -283,42 +305,21 @@
     {
       "guid": "https://golwg.360.cymru/?p=2211666",
       "welsh": "Datblygwyr yn tynnu cais cynllunio Canolfan Ddata Menai yn ôl",
-      "english": "Developers withdraw Menai Data Centre planning application",
+      "english": "Developers withdraw planning application for Menai Data Centre",
       "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2211666-datblygwyr-tynnu-cais-cynllunio-canolfan-ddata?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=oDs4WJ7D",
       "pubDate": "Thu, 10 Dec 2026 16:14:39 +0000",
-      "feedPosition": 7,
-      "fetchedAt": "2026-12-11T23:19:04.156Z",
-      "category": null,
-      "welshGlosses": [
-        "Developers",
-        "in",
-        "draw",
-        "Try",
-        "Plan",
-        "Centre",
-        "Data",
-        "Menai",
-        "in",
-        "Trace"
-      ],
-      "englishGlosses": [
-        "Datblygwyr",
-        "Tynnu’n Ôl",
-        "Menai",
-        "Data",
-        "Canolfan",
-        "cynllunio",
-        "Cais"
-      ]
+      "feedPosition": 8,
+      "fetchedAt": "2026-12-12T21:59:30.906Z",
+      "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2211655",
       "welsh": "Ffenestri Nadolig yn dod â’r gymuned ynghyd i gefnogi Banc Bwyd Caerdydd",
-      "english": "Christmas Windows bring the community together to support Cardiff Foodbank",
+      "english": "Christmas windows bring the community together to support Cardiff Foodbank",
       "url": "https://golwg.360.cymru/newyddion/2211655-ffenestri-nadolig-gymuned-ynghyd-gefnogi-banc-bwyd?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=8ysar5lO",
       "pubDate": "Thu, 10 Dec 2026 15:51:22 +0000",
-      "feedPosition": 8,
-      "fetchedAt": "2026-12-11T23:19:04.156Z",
+      "feedPosition": 9,
+      "fetchedAt": "2026-12-12T21:59:30.906Z",
       "category": null
     },
     {
@@ -327,8 +328,8 @@
       "english": "“Solution… in principle” to continue funding the Coalfields Regeneration Trust",
       "url": "https://golwg.360.cymru/newyddion/amgylchedd/2211660-datrysiad-mewn-egwyddor-mwyn-parhau-ariannu?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=BpsyYA73",
       "pubDate": "Thu, 10 Dec 2026 15:01:38 +0000",
-      "feedPosition": 9,
-      "fetchedAt": "2026-12-11T23:19:04.156Z",
+      "feedPosition": 10,
+      "fetchedAt": "2026-12-12T21:59:30.906Z",
       "category": null
     },
     {
@@ -337,8 +338,8 @@
       "english": "Concern about the future funding of mine spoil tip safety work and the regeneration of coalfield communities in Wales",
       "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2211598-pryder-ddyfodol-ariannu-gwaith-diogelwch-tomenni?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=oDs4WJgD",
       "pubDate": "Wed, 09 Dec 2026 16:00:40 +0000",
-      "feedPosition": 10,
-      "fetchedAt": "2026-12-11T23:19:04.156Z",
+      "feedPosition": 11,
+      "fetchedAt": "2026-12-12T21:59:30.906Z",
       "category": null
     },
     {
@@ -347,8 +348,8 @@
       "english": "In memory of Judge Ray Singh: “Quite a pioneer”",
       "url": "https://golwg.360.cymru/newyddion/cymru/2211581-teyrngedau-barnwr-singh-tipyn-arloeswr?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=3Ms0NgyB",
       "pubDate": "Wed, 09 Dec 2026 13:27:32 +0000",
-      "feedPosition": 11,
-      "fetchedAt": "2026-12-11T23:19:04.156Z",
+      "feedPosition": 12,
+      "fetchedAt": "2026-12-12T21:59:30.906Z",
       "category": null
     },
     {
@@ -357,8 +358,8 @@
       "english": "Tributes to Lord Roger Roberts",
       "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2211569-teyrngedau-arglwydd-roger-roberts?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=LPs8D0wg",
       "pubDate": "Wed, 09 Dec 2026 11:37:17 +0000",
-      "feedPosition": 12,
-      "fetchedAt": "2026-12-11T23:19:04.156Z",
+      "feedPosition": 13,
+      "fetchedAt": "2026-12-12T21:59:30.906Z",
       "category": null
     },
     {
@@ -367,8 +368,8 @@
       "english": "Consultation on the initial direction of the Gwynedd Local Development Plan",
       "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2211558-ymgynghori-gyfeiriad-cychwynnol-cynllun-datblygu?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=Y0s0W28J",
       "pubDate": "Wed, 09 Dec 2026 10:08:55 +0000",
-      "feedPosition": 13,
-      "fetchedAt": "2026-12-11T23:19:04.156Z",
+      "feedPosition": 14,
+      "fetchedAt": "2026-12-12T21:59:30.906Z",
       "category": null
     },
     {
@@ -377,8 +378,8 @@
       "english": "New board to steer Wales towards net zero by 2040",
       "url": "https://golwg.360.cymru/newyddion/amgylchedd/2211499-tuag-at-sero-net?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=ynsdeA0M",
       "pubDate": "Wed, 09 Dec 2026 09:01:46 +0000",
-      "feedPosition": 14,
-      "fetchedAt": "2026-12-11T23:19:04.156Z",
+      "feedPosition": 15,
+      "fetchedAt": "2026-12-12T21:59:30.906Z",
       "category": null
     },
     {
@@ -387,8 +388,8 @@
       "english": "Stephen Kinnock defends his record on investment in the steel industry",
       "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2211536-kinnock-amddiffyn-record-fuddsoddiad-diwydiant?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=18sr7JLM",
       "pubDate": "Wed, 09 Dec 2026 08:01:23 +0000",
-      "feedPosition": 15,
-      "fetchedAt": "2026-12-11T23:19:04.156Z",
+      "feedPosition": 16,
+      "fetchedAt": "2026-12-12T21:59:30.906Z",
       "category": null
     },
     {
@@ -397,8 +398,8 @@
       "english": "Men to fight, women to suffer: old stereotypes in new worlds",
       "url": "https://golwg.360.cymru/newyddion/gwyddoniaeth-a-thechnoleg/2211525-dynion-ymladd-merched-ddioddef-ystrydebau-mewn?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=BpsyYA4o",
       "pubDate": "Wed, 09 Dec 2026 06:01:25 +0000",
-      "feedPosition": 16,
-      "fetchedAt": "2026-12-11T23:19:04.156Z",
+      "feedPosition": 17,
+      "fetchedAt": "2026-12-12T21:59:30.906Z",
       "category": null
     },
     {
@@ -407,8 +408,8 @@
       "english": "Rhun ap Iorwerth challenges Reform leader over racist and misogynistic comments",
       "url": "https://golwg.360.cymru/newyddion/cymru/2211530-rhun-iorwerth-herio-arweinydd-reform-dros-sylwadau?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=47sNjDg0",
       "pubDate": "Tue, 08 Dec 2026 18:07:35 +0000",
-      "feedPosition": 17,
-      "fetchedAt": "2026-12-11T23:19:04.156Z",
+      "feedPosition": 18,
+      "fetchedAt": "2026-12-12T21:59:30.906Z",
       "category": null
     },
     {
@@ -417,10 +418,10 @@
       "english": "‘A ban on social media alone will not solve the problem’",
       "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2211513-fydd-gwaharddiad-gyfryngau-cymdeithasol-datrys?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=3Ms0NgAB",
       "pubDate": "Tue, 08 Dec 2026 15:52:36 +0000",
-      "feedPosition": 18,
-      "fetchedAt": "2026-12-11T23:19:04.156Z",
+      "feedPosition": 19,
+      "fetchedAt": "2026-12-12T21:59:30.906Z",
       "category": null
     }
   ],
-  "generatedAt": "2026-12-11T23:19:04.156Z"
+  "generatedAt": "2026-12-12T21:59:30.906Z"
 }
