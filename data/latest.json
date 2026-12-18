@@ -2,6 +2,39 @@
   "date": "2026-12-18",
   "headlines": [
     {
+      "guid": "https://golwg.360.cymru/?p=2212290",
+      "welsh": "Gwrthwynebiad i gynigion “dinistriol” Bwrdd Iechyd Addysgu Powys",
+      "english": "Opposition to the “destructive” proposals of the Powys Teaching Health Board",
+      "url": "https://golwg.360.cymru/newyddion/iechyd/2212290-gwrthwynebiad-gynigion-dinistriol-bwrdd-iechyd?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=rns7G1R5",
+      "pubDate": "Fri, 18 Dec 2026 15:22:32 +0000",
+      "feedPosition": 0,
+      "fetchedAt": "2026-12-18T19:43:23.866Z",
+      "category": null,
+      "welshGlosses": [
+        "Hostility",
+        "to",
+        "offers",
+        "sad",
+        "Board",
+        "Healt",
+        "enthusiasm",
+        "Powis"
+      ],
+      "englishGlosses": [
+        "Lleoliad",
+        "i",
+        "'r",
+        "dinistriol",
+        "Cynigion",
+        "o",
+        "'r",
+        "Mhowys",
+        "Dysgu",
+        "Healt",
+        "Enw"
+      ]
+    },
+    {
       "guid": "https://golwg.360.cymru/?p=2212277",
       "welsh": "Gobaith o feithrin cricedwyr o’r gorllewin unwaith eto",
       "english": "Hope of nurturing cricketers from the west once again",
@@ -562,17 +595,7 @@
       "feedPosition": 11,
       "fetchedAt": "2026-12-18T00:28:46.802Z",
       "category": null
-    },
-    {
-      "guid": "https://golwg.360.cymru/?p=2212049",
-      "welsh": "Anrheg Nadolig farwol: teulu o Gymru’n dal i geisio cyfiawnder",
-      "english": "A deadly Christmas gift: a family from Wales is still seeking justice",
-      "url": "https://golwg.360.cymru/newyddion/rhyngwladol/2212049-anrheg-nadolig-farwol-teulu-gymru-geisio?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=eOsA5RNR",
-      "pubDate": "Wed, 16 Dec 2026 13:17:40 +0000",
-      "feedPosition": 12,
-      "fetchedAt": "2026-12-18T00:28:46.802Z",
-      "category": null
     }
   ],
-  "generatedAt": "2026-12-18T12:34:09.446Z"
+  "generatedAt": "2026-12-18T19:43:23.866Z"
 }
