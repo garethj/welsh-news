@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "headlines": [
     {
       "guid": "https://golwg.360.cymru/?p=2212290",
@@ -8,7 +8,7 @@
       "url": "https://golwg.360.cymru/newyddion/iechyd/2212290-gwrthwynebiad-gynigion-dinistriol-bwrdd-iechyd?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=rns7G1R5",
       "pubDate": "Fri, 18 Dec 2026 15:22:32 +0000",
       "feedPosition": 0,
-      "fetchedAt": "2026-12-18T19:43:23.866Z",
+      "fetchedAt": "2026-12-19T00:24:27.810Z",
       "category": null,
       "welshGlosses": [
         "Hostility",
@@ -40,8 +40,8 @@
       "english": "Hope of nurturing cricketers from the west once again",
       "url": "https://golwg.360.cymru/newyddion/2212277-gobaith-feithrin-cricedwyr-gorllewin-unwaith?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=18sr7Jjl",
       "pubDate": "Fri, 18 Dec 2026 12:32:53 +0000",
-      "feedPosition": 0,
-      "fetchedAt": "2026-12-18T12:34:09.446Z",
+      "feedPosition": 1,
+      "fetchedAt": "2026-12-19T00:24:27.810Z",
       "category": null,
       "welshGlosses": [
         "Hope",
@@ -71,8 +71,8 @@
       "english": "A new report provides a clear and reliable picture of the care sector in Wales",
       "url": "https://golwg.360.cymru/newyddion/iechyd/2212259-adroddiad-newydd-rhoi-darlun-clir-dibynadwy-sector?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=0psg1nWM",
       "pubDate": "Fri, 18 Dec 2026 12:02:41 +0000",
-      "feedPosition": 1,
-      "fetchedAt": "2026-12-18T12:34:09.446Z",
+      "feedPosition": 2,
+      "fetchedAt": "2026-12-19T00:24:27.810Z",
       "category": null,
       "welshGlosses": [
         "report",
@@ -112,8 +112,8 @@
       "english": "Welcoming a new law banning wet wipes in Wales",
       "url": "https://golwg.360.cymru/newyddion/arian-a-busnes/2212245-croesawu-deddf-newydd-gwahardd-weips-gwlyb-nghymru?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=E5sGDeEG",
       "pubDate": "Fri, 18 Dec 2026 11:25:30 +0000",
-      "feedPosition": 2,
-      "fetchedAt": "2026-12-18T12:34:09.446Z",
+      "feedPosition": 3,
+      "fetchedAt": "2026-12-19T00:24:27.810Z",
       "category": null,
       "welshGlosses": [
         "Welcome",
@@ -144,8 +144,8 @@
       "english": "The Deputy Minister for Transport expresses his “frustration” with the company repairing Menai Bridge",
       "url": "https://golwg.360.cymru/newyddion/2212254-dirprwy-weinidog-trafnidiaeth-mynegi?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=3Ms0Ng72",
       "pubDate": "Fri, 18 Dec 2026 11:15:17 +0000",
-      "feedPosition": 3,
-      "fetchedAt": "2026-12-18T12:34:09.446Z",
+      "feedPosition": 4,
+      "fetchedAt": "2026-12-19T00:24:27.810Z",
       "category": null,
       "welshGlosses": [
         "the",
@@ -185,8 +185,8 @@
       "english": "£1.2 billion from the Welsh Government to improve care",
       "url": "https://golwg.360.cymru/newyddion/iechyd/2212248-1-2-gan-lywodraeth-cymru-i-wella-gofal?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=wPs0aDMy",
       "pubDate": "Fri, 18 Dec 2026 11:09:45 +0000",
-      "feedPosition": 4,
-      "fetchedAt": "2026-12-18T12:34:09.446Z",
+      "feedPosition": 5,
+      "fetchedAt": "2026-12-19T00:24:27.810Z",
       "category": null,
       "welshGlosses": [
         "1.",
@@ -195,7 +195,7 @@
         "Government",
         "Wales",
         "to",
-        "improve",
+        "better",
         "care"
       ],
       "englishGlosses": [
@@ -217,8 +217,8 @@
       "english": "Report calls for regular screening for concussions in the world of rugby",
       "url": "https://golwg.360.cymru/newyddion/iechyd/2212200-adroddiad-galw-sgrinio-rheolaidd-gyfer-ergydion?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=AOsR0403",
       "pubDate": "Fri, 18 Dec 2026 08:01:18 +0000",
-      "feedPosition": 5,
-      "fetchedAt": "2026-12-18T12:34:09.446Z",
+      "feedPosition": 6,
+      "fetchedAt": "2026-12-19T00:24:27.810Z",
       "category": null,
       "welshGlosses": [
         "report",
@@ -229,7 +229,7 @@
         "Regular",
         "on",
         "for",
-        "hits",
+        "Shots",
         "I",
         "h%d",
         "in",
@@ -258,8 +258,8 @@
       "english": "Institute of Welsh Government: Plaid Cymru and Labour agreement “does not remove the financial pressure”",
       "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2212203-canolfan-llywodraethiant-cymru-cytundeb-plaid?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=47sNjDjp",
       "pubDate": "Thu, 17 Dec 2026 17:36:04 +0000",
-      "feedPosition": 0,
-      "fetchedAt": "2026-12-18T00:28:46.802Z",
+      "feedPosition": 7,
+      "fetchedAt": "2026-12-19T00:24:27.810Z",
       "category": null,
       "welshGlosses": [
         "Centre",
@@ -296,76 +296,23 @@
     },
     {
       "guid": "https://golwg.360.cymru/?p=2212207",
-      "welsh": "Taro’r targed: tafarn gymunedol yn cynnal sesiynau dartiau newydd rhwng cenedlaethau",
-      "english": "Hitting the target: a community pub hosts new intergenerational darts sessions",
-      "url": "https://golwg.360.cymru/newyddion/cymru/2212207-taro-targed-tafarn-gymunedol-cynnal-sesiynau?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=W0sDRoRE",
+      "welsh": "Taro’r targed: Tafarn gymunedol yn cynnal sesiynau dartiau newydd rhwng cenedlaethau",
+      "english": "Hitting the target: Community pub hosts new intergenerational darts sessions",
+      "url": "https://golwg.360.cymru/newyddion/arian-a-busnes/2212207-taro-targed-tafarn-gymunedol-cynnal-sesiynau?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=W0sDRoRE",
       "pubDate": "Thu, 17 Dec 2026 17:30:04 +0000",
-      "feedPosition": 1,
-      "fetchedAt": "2026-12-18T00:28:46.802Z",
-      "category": null,
-      "welshGlosses": [
-        "Hit the",
-        "Target",
-        "Pub",
-        "community",
-        "in",
-        "Undertaking",
-        "Permissions",
-        "",
-        "new",
-        "between",
-        "musican"
-      ],
-      "englishGlosses": [
-        "Taro",
-        "'r",
-        "Targed",
-        "a.",
-        "cymuned",
-        "Tafarn",
-        "GWESTEIWYR",
-        "newydd",
-        "rhyngenedlaethol",
-        "Dartiau",
-        "Sesiynau"
-      ]
+      "feedPosition": 8,
+      "fetchedAt": "2026-12-19T00:24:27.810Z",
+      "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2212197",
       "welsh": "‘Ewyllys gwleidyddol i dorri’n rhydd o’r gorffennol’: tlodi plant yng Nghymru",
       "english": "‘Political will to break free from the past’: child poverty in Wales",
-      "url": "https://golwg.360.cymru/newyddion/cymru/2212197-ewyllys-gwleidyddol-dorri-rhydd-gorffennol-tlodi?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=GpsLENE3",
+      "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2212197-ewyllys-gwleidyddol-dorri-rhydd-gorffennol-tlodi?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=GpsLENE3",
       "pubDate": "Thu, 17 Dec 2026 17:17:53 +0000",
-      "feedPosition": 2,
-      "fetchedAt": "2026-12-18T00:28:46.802Z",
-      "category": null,
-      "welshGlosses": [
-        "Will",
-        "survive",
-        "to",
-        "cut",
-        "free",
-        "O",
-        "past",
-        "Impoverished",
-        "Children",
-        "in",
-        "Wales"
-      ],
-      "englishGlosses": [
-        "gwleidyddol",
-        "Will.",
-        "i",
-        "Egwyl.",
-        "rhydd",
-        "o",
-        "'r",
-        "gorffennol",
-        "Plentyn",
-        "Tlodi",
-        "yn",
-        "Cymru"
-      ]
+      "feedPosition": 9,
+      "fetchedAt": "2026-12-19T00:24:27.810Z",
+      "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2212178",
@@ -373,31 +320,9 @@
       "english": "Andy Burnham's ten-year plan “not revolutionary for Wales”",
       "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2212178-cynllun-deng-mlynedd-andy-burnham-ddim?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=E5sGDeD4",
       "pubDate": "Thu, 17 Dec 2026 14:54:31 +0000",
-      "feedPosition": 3,
-      "fetchedAt": "2026-12-18T00:28:46.802Z",
-      "category": null,
-      "welshGlosses": [
-        "Plan",
-        "ten",
-        "years",
-        "Andy",
-        "Burnham",
-        "not",
-        "in",
-        "revolutionary",
-        "to",
-        "Wales"
-      ],
-      "englishGlosses": [
-        "Andy",
-        "Burnham",
-        "deg mlynedd",
-        "Cynllun",
-        "ddim",
-        "chwyldroadol",
-        "am",
-        "Cymru"
-      ]
+      "feedPosition": 10,
+      "fetchedAt": "2026-12-19T00:24:27.810Z",
+      "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2212180",
@@ -405,76 +330,19 @@
       "english": "Artwork celebrating Mike Peters and The Alarm to be unveiled in Rhyl",
       "url": "https://golwg.360.cymru/newyddion/cymru/2212180-gwaith-celf-ddathlu-mike-peters-alarm-cael?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=Pes2787B",
       "pubDate": "Thu, 17 Dec 2026 14:12:34 +0000",
-      "feedPosition": 4,
-      "fetchedAt": "2026-12-18T00:28:46.802Z",
-      "category": null,
-      "welshGlosses": [
-        "Works",
-        "Art",
-        "to",
-        "GO!!",
-        "Mike",
-        "Peters",
-        "and",
-        "a_BAR_an_BAR_the",
-        "Alarm",
-        "in",
-        "have",
-        "his/her",
-        "unveil",
-        "in",
-        "the",
-        "Rhyl"
-      ],
-      "englishGlosses": [
-        "Rhwydwaith",
-        "dathlu",
-        "Mike",
-        "CanolCity name (optional, probably does not need a translation)",
-        "a",
-        "Y",
-        "braw",
-        "i",
-        "bod",
-        "wedi'i ddatgelu",
-        "yn",
-        "Y Rhyl"
-      ]
+      "feedPosition": 11,
+      "fetchedAt": "2026-12-19T00:24:27.810Z",
+      "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2212170",
       "welsh": "Andy Burnham yn addo sefydlu Senedd y Cenhedloedd a’r Rhanbarthau",
-      "english": "Andy Burnham pledges to establish an Assembly of Nations and Regions",
+      "english": "Andy Burnham promises to establish an Assembly of Nations and Regions",
       "url": "https://golwg.360.cymru/newyddion/prydain/2212170-andy-burnham-addo-sefydlu-senedd-cenhedloedd?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=47sNjDBn",
       "pubDate": "Thu, 17 Dec 2026 12:56:44 +0000",
-      "feedPosition": 5,
-      "fetchedAt": "2026-12-18T00:28:46.802Z",
-      "category": null,
-      "welshGlosses": [
-        "Andy",
-        "Burnham",
-        "in",
-        "promise",
-        "Install",
-        "Parliament",
-        "the",
-        "nations",
-        "and indemnities and the",
-        "ClusterIntegration|Zone"
-      ],
-      "englishGlosses": [
-        "Andy",
-        "Burnham",
-        "addewidion",
-        "i",
-        "sefydlu",
-        "un",
-        "Cynulliad",
-        "o",
-        "Cenedl",
-        "a",
-        "Rhanbarth"
-      ]
+      "feedPosition": 12,
+      "fetchedAt": "2026-12-19T00:24:27.810Z",
+      "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2212129",
@@ -482,37 +350,9 @@
       "english": "Relaxing the tax rules on holiday accommodation “does not go far enough”",
       "url": "https://golwg.360.cymru/newyddion/arian-a-busnes/2212129-llacio-rheolau-treth-lety-gwyliau-ddim-mynd-ddigon?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=GpsLENo3",
       "pubDate": "Thu, 17 Dec 2026 10:20:52 +0000",
-      "feedPosition": 6,
-      "fetchedAt": "2026-12-18T00:28:46.802Z",
-      "category": null,
-      "welshGlosses": [
-        "Relax the",
-        "Rules",
-        "Tax",
-        "on",
-        "accommodation",
-        "Holiday",
-        "not",
-        "in",
-        "",
-        "in",
-        "enough",
-        "far"
-      ],
-      "englishGlosses": [
-        "cardio",
-        "'r",
-        "Treth",
-        "Rheolau",
-        "ar",
-        "GŴYL",
-        "Llety",
-        "yn",
-        "ddim",
-        "Mynd",
-        "pell",
-        "digon"
-      ]
+      "feedPosition": 13,
+      "fetchedAt": "2026-12-19T00:24:27.810Z",
+      "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2212112",
@@ -520,50 +360,18 @@
       "english": "Campaigners in favour of South Cardiff School are calling for an end to the delay",
       "url": "https://golwg.360.cymru/newyddion/addysg/2212112-ymgyrchwyr-blaid-ysgol-caerdydd-galw-gorau-oedi?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=Pes278PB",
       "pubDate": "Thu, 17 Dec 2026 10:12:06 +0000",
-      "feedPosition": 7,
-      "fetchedAt": "2026-12-18T00:28:46.802Z",
-      "category": null,
-      "welshGlosses": [
-        "Campaigners",
-        "of",
-        "party",
-        "School",
-        "Right",
-        "Cardiff",
-        "in",
-        "Call",
-        "for",
-        "give the",
-        "Top",
-        "to",
-        "Clay"
-      ],
-      "englishGlosses": [
-        "Ymgyrchwyr",
-        "yn",
-        "O blaid",
-        "o",
-        "De",
-        "",
-        "Term",
-        "dach",
-        "Yn Galw",
-        "am",
-        "un",
-        "a",
-        "i",
-        "'r",
-        "Oedi"
-      ]
+      "feedPosition": 14,
+      "fetchedAt": "2026-12-19T00:24:27.810Z",
+      "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2212116",
       "welsh": "“Mynd mewn cylchoedd”: Comisiynydd Plant Cymru yn beirniadu’r cynnydd yn sgil achos Neil Foden",
       "english": "“Going in circles”: The Children's Commissioner for Wales criticizes the progress made following the Neil Foden case",
-      "url": "https://golwg.360.cymru/newyddion/cymru/2212116-mynd-mewn-cylchoedd-comisiynydd-plant-cymru?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=eOsA5Rl7",
+      "url": "https://golwg.360.cymru/newyddion/addysg/2212116-mynd-mewn-cylchoedd-comisiynydd-plant-cymru?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=eOsA5Rl7",
       "pubDate": "Thu, 17 Dec 2026 09:54:08 +0000",
-      "feedPosition": 8,
-      "fetchedAt": "2026-12-18T00:28:46.802Z",
+      "feedPosition": 15,
+      "fetchedAt": "2026-12-19T00:24:27.810Z",
       "category": null
     },
     {
@@ -572,8 +380,8 @@
       "english": "“No young person should feel lonely over the Christmas period”",
       "url": "https://golwg.360.cymru/newyddion/cymru/2212083-ddylai-unrhyw-berson-ifanc-deimlo-unig-dros-gyfnod?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=eOsA5RWR",
       "pubDate": "Wed, 16 Dec 2026 15:24:06 +0000",
-      "feedPosition": 9,
-      "fetchedAt": "2026-12-18T00:28:46.802Z",
+      "feedPosition": 16,
+      "fetchedAt": "2026-12-19T00:24:27.810Z",
       "category": null
     },
     {
@@ -582,8 +390,8 @@
       "english": "Promise of additional funding for S4C children's programs",
       "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2212070-addewid-arian-ychwanegol-raglenni-plant?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=oDs4WJ23",
       "pubDate": "Wed, 16 Dec 2026 14:55:09 +0000",
-      "feedPosition": 10,
-      "fetchedAt": "2026-12-18T00:28:46.802Z",
+      "feedPosition": 17,
+      "fetchedAt": "2026-12-19T00:24:27.810Z",
       "category": null
     },
     {
@@ -592,10 +400,10 @@
       "english": "“At one time, the state in Wales and Welsh Labour were synonymous with each other”",
       "url": "https://golwg.360.cymru/newyddion/2212056-adeg-roedd-wladwriaeth-nghymru-llafur-cymru?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=pgseG5DW",
       "pubDate": "Wed, 16 Dec 2026 13:59:37 +0000",
-      "feedPosition": 11,
-      "fetchedAt": "2026-12-18T00:28:46.802Z",
+      "feedPosition": 18,
+      "fetchedAt": "2026-12-19T00:24:27.810Z",
       "category": null
     }
   ],
-  "generatedAt": "2026-12-18T19:43:23.866Z"
+  "generatedAt": "2026-12-19T00:24:27.810Z"
 }
