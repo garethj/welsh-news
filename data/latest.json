@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "headlines": [
     {
       "guid": "https://golwg.360.cymru/?p=2212290",
@@ -8,7 +8,7 @@
       "url": "https://golwg.360.cymru/newyddion/iechyd/2212290-gwrthwynebiad-gynigion-dinistriol-bwrdd-iechyd?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=rns7G1R5",
       "pubDate": "Fri, 18 Dec 2026 15:22:32 +0000",
       "feedPosition": 0,
-      "fetchedAt": "2026-12-19T00:24:27.810Z",
+      "fetchedAt": "2026-12-20T12:01:30.094Z",
       "category": null,
       "welshGlosses": [
         "Hostility",
@@ -41,7 +41,7 @@
       "url": "https://golwg.360.cymru/newyddion/2212277-gobaith-feithrin-cricedwyr-gorllewin-unwaith?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=18sr7Jjl",
       "pubDate": "Fri, 18 Dec 2026 12:32:53 +0000",
       "feedPosition": 1,
-      "fetchedAt": "2026-12-19T00:24:27.810Z",
+      "fetchedAt": "2026-12-20T12:01:30.094Z",
       "category": null,
       "welshGlosses": [
         "Hope",
@@ -72,7 +72,7 @@
       "url": "https://golwg.360.cymru/newyddion/iechyd/2212259-adroddiad-newydd-rhoi-darlun-clir-dibynadwy-sector?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=0psg1nWM",
       "pubDate": "Fri, 18 Dec 2026 12:02:41 +0000",
       "feedPosition": 2,
-      "fetchedAt": "2026-12-19T00:24:27.810Z",
+      "fetchedAt": "2026-12-20T12:01:30.094Z",
       "category": null,
       "welshGlosses": [
         "report",
@@ -109,11 +109,11 @@
     {
       "guid": "https://golwg.360.cymru/?p=2212245",
       "welsh": "Croesawu deddf newydd sy’n gwahardd weips gwlyb yng Nghymru",
-      "english": "Welcoming a new law banning wet wipes in Wales",
+      "english": "Welcoming a new law that bans wet wipes in Wales",
       "url": "https://golwg.360.cymru/newyddion/arian-a-busnes/2212245-croesawu-deddf-newydd-gwahardd-weips-gwlyb-nghymru?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=E5sGDeEG",
       "pubDate": "Fri, 18 Dec 2026 11:25:30 +0000",
       "feedPosition": 3,
-      "fetchedAt": "2026-12-19T00:24:27.810Z",
+      "fetchedAt": "2026-12-20T12:01:30.094Z",
       "category": null,
       "welshGlosses": [
         "Welcome",
@@ -131,7 +131,8 @@
         "a.",
         "newydd",
         "Cyfraith",
-        "gwahardd",
+        "hynny",
+        "Gwaharddiadau",
         "wlyb",
         "gwipiau",
         "yn",
@@ -145,7 +146,7 @@
       "url": "https://golwg.360.cymru/newyddion/2212254-dirprwy-weinidog-trafnidiaeth-mynegi?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=3Ms0Ng72",
       "pubDate": "Fri, 18 Dec 2026 11:15:17 +0000",
       "feedPosition": 4,
-      "fetchedAt": "2026-12-19T00:24:27.810Z",
+      "fetchedAt": "2026-12-20T12:01:30.094Z",
       "category": null,
       "welshGlosses": [
         "the",
@@ -186,7 +187,7 @@
       "url": "https://golwg.360.cymru/newyddion/iechyd/2212248-1-2-gan-lywodraeth-cymru-i-wella-gofal?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=wPs0aDMy",
       "pubDate": "Fri, 18 Dec 2026 11:09:45 +0000",
       "feedPosition": 5,
-      "fetchedAt": "2026-12-19T00:24:27.810Z",
+      "fetchedAt": "2026-12-20T12:01:30.094Z",
       "category": null,
       "welshGlosses": [
         "1.",
@@ -218,7 +219,7 @@
       "url": "https://golwg.360.cymru/newyddion/iechyd/2212200-adroddiad-galw-sgrinio-rheolaidd-gyfer-ergydion?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=AOsR0403",
       "pubDate": "Fri, 18 Dec 2026 08:01:18 +0000",
       "feedPosition": 6,
-      "fetchedAt": "2026-12-19T00:24:27.810Z",
+      "fetchedAt": "2026-12-20T12:01:30.094Z",
       "category": null,
       "welshGlosses": [
         "report",
@@ -229,7 +230,7 @@
         "Regular",
         "on",
         "for",
-        "Shots",
+        "hits",
         "I",
         "h%d",
         "in",
@@ -259,7 +260,7 @@
       "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2212203-canolfan-llywodraethiant-cymru-cytundeb-plaid?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=47sNjDjp",
       "pubDate": "Thu, 17 Dec 2026 17:36:04 +0000",
       "feedPosition": 7,
-      "fetchedAt": "2026-12-19T00:24:27.810Z",
+      "fetchedAt": "2026-12-20T12:01:30.094Z",
       "category": null,
       "welshGlosses": [
         "Centre",
@@ -297,11 +298,11 @@
     {
       "guid": "https://golwg.360.cymru/?p=2212207",
       "welsh": "Taro’r targed: Tafarn gymunedol yn cynnal sesiynau dartiau newydd rhwng cenedlaethau",
-      "english": "Hitting the target: Community pub hosts new intergenerational darts sessions",
+      "english": "Hitting the target: A community pub hosts new intergenerational darts sessions",
       "url": "https://golwg.360.cymru/newyddion/arian-a-busnes/2212207-taro-targed-tafarn-gymunedol-cynnal-sesiynau?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=W0sDRoRE",
       "pubDate": "Thu, 17 Dec 2026 17:30:04 +0000",
       "feedPosition": 8,
-      "fetchedAt": "2026-12-19T00:24:27.810Z",
+      "fetchedAt": "2026-12-20T12:01:30.094Z",
       "category": null
     },
     {
@@ -311,7 +312,7 @@
       "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2212197-ewyllys-gwleidyddol-dorri-rhydd-gorffennol-tlodi?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=GpsLENE3",
       "pubDate": "Thu, 17 Dec 2026 17:17:53 +0000",
       "feedPosition": 9,
-      "fetchedAt": "2026-12-19T00:24:27.810Z",
+      "fetchedAt": "2026-12-20T12:01:30.094Z",
       "category": null
     },
     {
@@ -321,7 +322,7 @@
       "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2212178-cynllun-deng-mlynedd-andy-burnham-ddim?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=E5sGDeD4",
       "pubDate": "Thu, 17 Dec 2026 14:54:31 +0000",
       "feedPosition": 10,
-      "fetchedAt": "2026-12-19T00:24:27.810Z",
+      "fetchedAt": "2026-12-20T12:01:30.094Z",
       "category": null
     },
     {
@@ -331,17 +332,17 @@
       "url": "https://golwg.360.cymru/newyddion/cymru/2212180-gwaith-celf-ddathlu-mike-peters-alarm-cael?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=Pes2787B",
       "pubDate": "Thu, 17 Dec 2026 14:12:34 +0000",
       "feedPosition": 11,
-      "fetchedAt": "2026-12-19T00:24:27.810Z",
+      "fetchedAt": "2026-12-20T12:01:30.094Z",
       "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2212170",
       "welsh": "Andy Burnham yn addo sefydlu Senedd y Cenhedloedd a’r Rhanbarthau",
-      "english": "Andy Burnham promises to establish an Assembly of Nations and Regions",
+      "english": "Andy Burnham promises to establish the Parliament of Nations and Regions",
       "url": "https://golwg.360.cymru/newyddion/prydain/2212170-andy-burnham-addo-sefydlu-senedd-cenhedloedd?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=47sNjDBn",
       "pubDate": "Thu, 17 Dec 2026 12:56:44 +0000",
       "feedPosition": 12,
-      "fetchedAt": "2026-12-19T00:24:27.810Z",
+      "fetchedAt": "2026-12-20T12:01:30.094Z",
       "category": null
     },
     {
@@ -351,7 +352,7 @@
       "url": "https://golwg.360.cymru/newyddion/arian-a-busnes/2212129-llacio-rheolau-treth-lety-gwyliau-ddim-mynd-ddigon?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=GpsLENo3",
       "pubDate": "Thu, 17 Dec 2026 10:20:52 +0000",
       "feedPosition": 13,
-      "fetchedAt": "2026-12-19T00:24:27.810Z",
+      "fetchedAt": "2026-12-20T12:01:30.094Z",
       "category": null
     },
     {
@@ -361,17 +362,17 @@
       "url": "https://golwg.360.cymru/newyddion/addysg/2212112-ymgyrchwyr-blaid-ysgol-caerdydd-galw-gorau-oedi?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=Pes278PB",
       "pubDate": "Thu, 17 Dec 2026 10:12:06 +0000",
       "feedPosition": 14,
-      "fetchedAt": "2026-12-19T00:24:27.810Z",
+      "fetchedAt": "2026-12-20T12:01:30.094Z",
       "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2212116",
       "welsh": "“Mynd mewn cylchoedd”: Comisiynydd Plant Cymru yn beirniadu’r cynnydd yn sgil achos Neil Foden",
-      "english": "“Going in circles”: The Children's Commissioner for Wales criticizes the progress made following the Neil Foden case",
+      "english": "“Going round in circles”: The Children's Commissioner for Wales criticizes the progress made following the Neil Foden case",
       "url": "https://golwg.360.cymru/newyddion/addysg/2212116-mynd-mewn-cylchoedd-comisiynydd-plant-cymru?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=eOsA5Rl7",
       "pubDate": "Thu, 17 Dec 2026 09:54:08 +0000",
       "feedPosition": 15,
-      "fetchedAt": "2026-12-19T00:24:27.810Z",
+      "fetchedAt": "2026-12-20T12:01:30.094Z",
       "category": null
     },
     {
@@ -381,9 +382,9 @@
       "url": "https://golwg.360.cymru/newyddion/cymru/2212083-ddylai-unrhyw-berson-ifanc-deimlo-unig-dros-gyfnod?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=eOsA5RWR",
       "pubDate": "Wed, 16 Dec 2026 15:24:06 +0000",
       "feedPosition": 16,
-      "fetchedAt": "2026-12-19T00:24:27.810Z",
+      "fetchedAt": "2026-12-20T12:01:30.094Z",
       "category": null
     }
   ],
-  "generatedAt": "2026-12-19T23:51:12.519Z"
+  "generatedAt": "2026-12-20T12:01:30.094Z"
 }
