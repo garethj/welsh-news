@@ -2,6 +2,49 @@
   "date": "2026-12-22",
   "headlines": [
     {
+      "guid": "https://golwg.360.cymru/?p=2212472",
+      "welsh": "Andy Burnham yn barod i ailystyried datganoli, ond yn codi pryderon am blismona dros y ffin",
+      "english": "Andy Burnham is ready to reconsider devolution, but raises concerns about cross-border policing",
+      "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2212472-andy-burnham-barod-ailystyried-datganoli-codi?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=OysPlyBe",
+      "pubDate": "Tue, 22 Dec 2026 17:03:41 +0000",
+      "feedPosition": 0,
+      "fetchedAt": "2026-12-22T20:50:09.846Z",
+      "category": null,
+      "welshGlosses": [
+        "Andy",
+        "Burnham",
+        "in",
+        "ready",
+        "to",
+        "reconsider",
+        "Devolve",
+        "but",
+        "in",
+        "Raise",
+        "worries",
+        "for",
+        "policing",
+        "over",
+        "the",
+        "Border"
+      ],
+      "englishGlosses": [
+        "Andy",
+        "Burnham",
+        "yw",
+        "Barod",
+        "i",
+        "ailystyried",
+        "Datganoli",
+        "",
+        "codiadau",
+        "PRYDERON",
+        "Ynglŷn â",
+        "trawsfinöl",
+        "Heddlu"
+      ]
+    },
+    {
       "guid": "https://golwg.360.cymru/?p=2212458",
       "welsh": "Llafur yn rhybuddio mai £5m yw’r ‘lleiafswm’ i atal gwasanaethau digartrefedd rhag chwalu",
       "english": "Labour warns that £5m is the ‘minimum’ to prevent homelessness services from collapsing",
@@ -411,17 +454,7 @@
       "feedPosition": 16,
       "fetchedAt": "2026-12-22T13:53:24.454Z",
       "category": null
-    },
-    {
-      "guid": "https://golwg.360.cymru/?p=2212245",
-      "welsh": "Croesawu deddf newydd sy’n gwahardd weips gwlyb yng Nghymru",
-      "english": "Welcoming a new law banning wet wipes in Wales",
-      "url": "https://golwg.360.cymru/newyddion/arian-a-busnes/2212245-croesawu-deddf-newydd-gwahardd-weips-gwlyb-nghymru?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=E5sGDeEG",
-      "pubDate": "Fri, 18 Dec 2026 11:25:30 +0000",
-      "feedPosition": 17,
-      "fetchedAt": "2026-12-22T13:53:24.454Z",
-      "category": null
     }
   ],
-  "generatedAt": "2026-12-22T13:53:24.454Z"
+  "generatedAt": "2026-12-22T20:50:09.846Z"
 }
