@@ -87,39 +87,6 @@
       ]
     },
     {
-      "guid": "https://golwg.360.cymru/?p=2212488",
-      "welsh": "‘Gwneud Fin yn falch ohonof’ – Rory Gravelle yn ennill ysgoloriaeth",
-      "english": "‘Make Fin proud of me’ – Rory Gravelle wins scholarship",
-      "url": "https://golwg.360.cymru/newyddion/cymru/2212488-gwneud-falch-ohonof-rory-gravelle-ennill?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=7ds2ODpl",
-      "pubDate": "Wed, 23 Dec 2026 10:52:15 +0000",
-      "feedPosition": 2,
-      "fetchedAt": "2026-12-23T13:38:22.886Z",
-      "category": null,
-      "welshGlosses": [
-        "Do",
-        "The End",
-        "in",
-        "proud",
-        "from me",
-        "Rory",
-        "Gravelle",
-        "in",
-        "Win",
-        "Scholarship"
-      ],
-      "englishGlosses": [
-        "Hyll",
-        "Diwedd",
-        "balch",
-        "o",
-        "",
-        "Rory",
-        "Gravelle",
-        "ENNILL",
-        "Ysgoloriaeth"
-      ]
-    },
-    {
       "guid": "https://golwg.360.cymru/?p=2212479",
       "welsh": "Addo 50%, rhagweld 45% – bwlch rhwng addewid Plaid Cymru a chynlluniau’r Llywodraeth",
       "english": "Promising 50%, forecasting 45% – a gap between Plaid Cymru's promise and the Government's plans",
@@ -330,7 +297,43 @@
       "pubDate": "Tue, 22 Dec 2026 09:38:31 +0000",
       "feedPosition": 8,
       "fetchedAt": "2026-12-23T13:38:22.886Z",
-      "category": null
+      "category": null,
+      "welshGlosses": [
+        "",
+        "of",
+        "",
+        "",
+        "",
+        "",
+        "to",
+        "",
+        "",
+        "",
+        "after",
+        "",
+        "",
+        ""
+      ],
+      "englishGlosses": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
     },
     {
       "guid": "https://golwg.360.cymru/?p=2212419",
@@ -401,37 +404,7 @@
       "feedPosition": 15,
       "fetchedAt": "2026-12-23T13:38:22.886Z",
       "category": null
-    },
-    {
-      "guid": "https://golwg.360.cymru/?p=2212323",
-      "welsh": "‘Rhaid i Blaid Cymru roi eu harian lle mae eu geiriau o ran gofal cymdeithasol’",
-      "english": "‘Plaid Cymru must put their money where their words are when it comes to social care’",
-      "url": "https://golwg.360.cymru/newyddion/iechyd/2212323-rhaid-blaid-cymru-harian-geiriau-gofal?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=rns7G1aO",
-      "pubDate": "Mon, 21 Dec 2026 09:41:59 +0000",
-      "feedPosition": 16,
-      "fetchedAt": "2026-12-23T13:38:22.886Z",
-      "category": null
-    },
-    {
-      "guid": "https://golwg.360.cymru/?p=2212340",
-      "welsh": "Llafur yn beirniadu toriadau i gymorth brys bum niwrnod ar ôl cytuno ar gyllideb Plaid Cymru",
-      "english": "Labour criticizes cuts to emergency assistance five days after agreeing to Plaid Cymru's budget",
-      "url": "https://golwg.360.cymru/newyddion/cymru/2212340-llafur-beirniadu-toriadau-gymorth-brys-niwrnod?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=R7swpPD3",
-      "pubDate": "Mon, 21 Dec 2026 09:38:49 +0000",
-      "feedPosition": 17,
-      "fetchedAt": "2026-12-23T13:38:22.886Z",
-      "category": null
-    },
-    {
-      "guid": "https://golwg.360.cymru/?p=2212329",
-      "welsh": "“Bygythiad sylweddol” i Reform wrth i Restore “hollti’r dde”, medd ymchwil newydd",
-      "english": "“Significant threat” to Reform as Restore “splits the right,” new research says",
-      "url": "https://golwg.360.cymru/newyddion/2212329-bygythiad-sylweddol-reform-wrth-restore-hollti?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=jDsjOr2l",
-      "pubDate": "Mon, 21 Dec 2026 07:01:17 +0000",
-      "feedPosition": 18,
-      "fetchedAt": "2026-12-23T13:38:22.886Z",
-      "category": null
     }
   ],
-  "generatedAt": "2026-12-23T13:38:22.886Z"
+  "generatedAt": "2026-12-23T20:38:06.535Z"
 }
