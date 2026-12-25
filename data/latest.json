@@ -2,6 +2,50 @@
   "date": "2026-12-25",
   "headlines": [
     {
+      "guid": "https://golwg.360.cymru/?p=2212379",
+      "welsh": "“Gall galwad ffôn olygu gymaint” – neges Nadolig gyntaf Rhun ap Iorwerth fel Prif Weinidog",
+      "english": "“A phone call can mean so much” – Rhun ap Iorwerth's first Christmas message as First Minister",
+      "url": "https://golwg.360.cymru/newyddion/cymru/2212379-gall-galwad-ffon-olygu-gymaint-neges-nadolig?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=NWsrNL45",
+      "pubDate": "Fri, 25 Dec 2026 07:01:58 +0000",
+      "feedPosition": 0,
+      "fetchedAt": "2026-12-25T13:36:14.572Z",
+      "category": null,
+      "welshGlosses": [
+        "Can",
+        "Call",
+        "tel",
+        "edit",
+        "so much",
+        "Usage",
+        "Christmas",
+        "first",
+        "Rhun",
+        "App",
+        "Iorwerth",
+        "as",
+        "Main",
+        ""
+      ],
+      "englishGlosses": [
+        "A.",
+        "ffôn",
+        "Galw",
+        "Wnewch",
+        "Oman",
+        "Felly",
+        "Llawer",
+        "rhun",
+        "<PROTECTED> ap <PROTECTED>/Meleri Williams",
+        "Iorwerth",
+        "cyntaf",
+        "Nadolig",
+        "neges",
+        "Graddfeyddunit description in lists",
+        "Cyntaf",
+        "baeth"
+      ]
+    },
+    {
       "guid": "https://golwg.360.cymru/?p=2212558",
       "welsh": "Neges Nadolig yr Annibynwyr",
       "english": "The Congregationalists' Christmas Message",
@@ -387,17 +431,7 @@
       "feedPosition": 16,
       "fetchedAt": "2026-12-25T01:16:11.845Z",
       "category": null
-    },
-    {
-      "guid": "https://golwg.360.cymru/?p=2212397",
-      "welsh": "Cwmni o’r gogledd yn cynyddu ei gapasiti cynhyrchu 29% drwy aildrefnu ei ffatri",
-      "english": "A company from the north is increasing its production capacity by 29% by reorganizing its factory",
-      "url": "https://golwg.360.cymru/newyddion/arian-a-busnes/2212397-cynyddu-capasiti-drwy-aildrefnu-ffatri?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=jDsjOr4l",
-      "pubDate": "Tue, 22 Dec 2026 07:01:51 +0000",
-      "feedPosition": 17,
-      "fetchedAt": "2026-12-25T01:16:11.845Z",
-      "category": null
     }
   ],
-  "generatedAt": "2026-12-25T01:16:11.845Z"
+  "generatedAt": "2026-12-25T13:36:14.572Z"
 }
