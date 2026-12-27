@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "headlines": [
     {
       "guid": "https://golwg.360.cymru/?p=2212379",
@@ -8,7 +8,7 @@
       "url": "https://golwg.360.cymru/newyddion/cymru/2212379-gall-galwad-ffon-olygu-gymaint-neges-nadolig?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=NWsrNL45",
       "pubDate": "Fri, 25 Dec 2026 07:01:58 +0000",
       "feedPosition": 0,
-      "fetchedAt": "2026-12-26T12:53:06.616Z",
+      "fetchedAt": "2026-12-27T00:39:41.312Z",
       "category": null,
       "welshGlosses": [
         "Can",
@@ -22,7 +22,7 @@
         "Rhun",
         "App",
         "Iorwerth",
-        "as",
+        "Like",
         "Main",
         ""
       ],
@@ -52,7 +52,7 @@
       "url": "https://golwg.360.cymru/newyddion/crefydd/2212558-neges-nadolig-annibynwyr?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=dJsN7GJd",
       "pubDate": "Thu, 24 Dec 2026 12:59:19 +0000",
       "feedPosition": 1,
-      "fetchedAt": "2026-12-26T12:53:06.616Z",
+      "fetchedAt": "2026-12-27T00:39:41.312Z",
       "category": null,
       "welshGlosses": [
         "Usage",
@@ -62,7 +62,7 @@
       ],
       "englishGlosses": [
         "Y",
-        "Congregadolwyr",
+        "Congregationalwyr",
         "Nadolig",
         "Neges"
       ]
@@ -74,7 +74,7 @@
       "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2212576-cadarnhau-ailstrwythuro-swyddfa-aelod-senedd-sydd?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=R7swpPGD",
       "pubDate": "Thu, 24 Dec 2026 12:51:11 +0000",
       "feedPosition": 2,
-      "fetchedAt": "2026-12-26T12:53:06.616Z",
+      "fetchedAt": "2026-12-27T00:39:41.312Z",
       "category": null,
       "welshGlosses": [
         "Affirm",
@@ -106,9 +106,9 @@
         "Pwy",
         "Oes",
         "y bu erioed.",
-        "cyhuddwyd",
+        "cyhuddus",
         "o",
-        "yn disodli",
+        "yn cymryd lle",
         "ei",
         "staff",
         "gyda",
@@ -118,11 +118,11 @@
     {
       "guid": "https://golwg.360.cymru/?p=2212451",
       "welsh": "Creu gêm gyfrifiadurol y Mabinogi gydag AI i hyrwyddo hanes Cymru",
-      "english": "Creating a Mabinogi computer game with AI to promote Welsh history",
+      "english": "Creating a computer game based on the Mabinogion with AI to promote Welsh history",
       "url": "https://golwg.360.cymru/newyddion/2212451-creu-gyfrifiadurol-mabinogi-gydag-hyrwyddo-hanes?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=aAsMaJG8",
       "pubDate": "Thu, 24 Dec 2026 11:59:22 +0000",
       "feedPosition": 3,
-      "fetchedAt": "2026-12-26T12:53:06.616Z",
+      "fetchedAt": "2026-12-27T00:39:41.312Z",
       "category": null,
       "welshGlosses": [
         "Create",
@@ -140,9 +140,12 @@
       "englishGlosses": [
         "Creu",
         "a.",
-        "Mabinogi",
         "cyfrifiadur",
         ".",
+        "wedi'i leoli",
+        "ar",
+        "'r",
+        "Mabinogi",
         "gyda",
         "Aye.",
         "i",
@@ -158,7 +161,7 @@
       "url": "https://golwg.360.cymru/newyddion/amgylchedd/2212561-calonogol-wrth-strategaeth-ynni-llywodraeth-cymru?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=pgseG5RY",
       "pubDate": "Thu, 24 Dec 2026 11:24:51 +0000",
       "feedPosition": 4,
-      "fetchedAt": "2026-12-26T12:53:06.616Z",
+      "fetchedAt": "2026-12-27T00:39:41.312Z",
       "category": null,
       "welshGlosses": [
         "Encouraging",
@@ -186,7 +189,7 @@
         "Strategaeth",
         "yn bygwth",
         "i",
-        "mynd ar gyfeiliorn",
+        "mynd oddi ar y trywydd",
         "Niwclear",
         "cynlluniau",
         "yn",
@@ -202,7 +205,7 @@
       "url": "https://golwg.360.cymru/newyddion/cymru/2212443-ysbyty-bore-gwaith-erbyn?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=W0sDRoJJ",
       "pubDate": "Thu, 24 Dec 2026 08:01:21 +0000",
       "feedPosition": 5,
-      "fetchedAt": "2026-12-26T12:53:06.616Z",
+      "fetchedAt": "2026-12-27T00:39:41.312Z",
       "category": null,
       "welshGlosses": [
         "I was",
@@ -243,11 +246,11 @@
     {
       "guid": "https://golwg.360.cymru/?p=2212542",
       "welsh": "Ailstrwythuro’r heddlu: “Mae lluoedd gwahanol yn medru cydweithio, cofiwch!”",
-      "english": "Restructuring the police: “Remember, different forces can work together!”",
+      "english": "Restructuring the police: \"Remember, different forces can work together!\"",
       "url": "https://golwg.360.cymru/newyddion/gwasanaethau-brys/2212542-ailstrwythuro-heddlu-lluoedd-gwahanol-medru?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=R7swpPWD",
       "pubDate": "Wed, 23 Dec 2026 17:58:50 +0000",
       "feedPosition": 6,
-      "fetchedAt": "2026-12-26T12:53:06.616Z",
+      "fetchedAt": "2026-12-27T00:39:41.312Z",
       "category": null,
       "welshGlosses": [
         "Restructuring the",
@@ -279,14 +282,14 @@
       "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2212533-gallai-1400-gwyliau-ddod-oddi-gofrestr-treth?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=GpsLENap",
       "pubDate": "Wed, 23 Dec 2026 15:25:01 +0000",
       "feedPosition": 7,
-      "fetchedAt": "2026-12-26T12:53:06.616Z",
+      "fetchedAt": "2026-12-27T00:39:41.312Z",
       "category": null,
       "welshGlosses": [
         "Could",
         "1.",
         "400%",
         "of",
-        "Dai",
+        "dai",
         "Holiday",
         "come",
         "from",
@@ -301,7 +304,7 @@
         "400%",
         "GŴYL",
         "Cartrefi",
-        "allem",
+        "allai",
         "bod",
         "Tynnwyd",
         "o",
@@ -318,7 +321,7 @@
       "url": "https://golwg.360.cymru/newyddion/arian-a-busnes/2212529-baddonau-cyhoeddus-cuddio-nghanol-caernarfon?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=DpsOARdj",
       "pubDate": "Wed, 23 Dec 2026 15:00:44 +0000",
       "feedPosition": 8,
-      "fetchedAt": "2026-12-26T12:53:06.616Z",
+      "fetchedAt": "2026-12-27T00:39:41.312Z",
       "category": null
     },
     {
@@ -328,17 +331,17 @@
       "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2212500-cwestiynau-nifer-llefydd-mewn-llochesi-wrth?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=GpsLEN1j",
       "pubDate": "Wed, 23 Dec 2026 11:18:52 +0000",
       "feedPosition": 9,
-      "fetchedAt": "2026-12-26T12:53:06.616Z",
+      "fetchedAt": "2026-12-27T00:39:41.312Z",
       "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2212495",
       "welsh": "Y Cambrian News yn tynnu honiadau yn ôl ac yn ymddiheuro’n ddiamod",
-      "english": "The Cambrian News retracts its allegations and apologises unreservedly",
+      "english": "The Cambrian News withdraws its allegations and apologises unreservedly",
       "url": "https://golwg.360.cymru/newyddion/cymru/2212495-cambrian-news-tynnu-honiadau-ymddiheuro-ddiamod?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=0psg1njp",
       "pubDate": "Wed, 23 Dec 2026 10:56:03 +0000",
       "feedPosition": 10,
-      "fetchedAt": "2026-12-26T12:53:06.616Z",
+      "fetchedAt": "2026-12-27T00:39:41.312Z",
       "category": null
     },
     {
@@ -348,7 +351,7 @@
       "url": "https://golwg.360.cymru/newyddion/cymru/2212479-addo-rhagweld-bwlch-rhwng-addewid-plaid-cymru?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=18sr7JWA",
       "pubDate": "Wed, 23 Dec 2026 10:44:36 +0000",
       "feedPosition": 11,
-      "fetchedAt": "2026-12-26T12:53:06.616Z",
+      "fetchedAt": "2026-12-27T00:39:41.312Z",
       "category": null
     },
     {
@@ -358,7 +361,7 @@
       "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2212472-andy-burnham-barod-ailystyried-datganoli-codi?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=OysPlyBe",
       "pubDate": "Tue, 22 Dec 2026 17:03:41 +0000",
       "feedPosition": 12,
-      "fetchedAt": "2026-12-26T12:53:06.616Z",
+      "fetchedAt": "2026-12-27T00:39:41.312Z",
       "category": null
     },
     {
@@ -368,7 +371,7 @@
       "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2212458-llafur-rhybuddio-lleiafswm-atal-gwasanaethau?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=rns7G1Pd",
       "pubDate": "Tue, 22 Dec 2026 12:06:44 +0000",
       "feedPosition": 13,
-      "fetchedAt": "2026-12-26T12:53:06.616Z",
+      "fetchedAt": "2026-12-27T00:39:41.312Z",
       "category": null
     },
     {
@@ -378,7 +381,7 @@
       "url": "https://golwg.360.cymru/newyddion/amgylchedd/2212430-awyr-dywyll-cymru-rhoi-cyfle-weld-cawod-meteor?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=jDsjOrMJ",
       "pubDate": "Tue, 22 Dec 2026 10:27:27 +0000",
       "feedPosition": 14,
-      "fetchedAt": "2026-12-26T12:53:06.616Z",
+      "fetchedAt": "2026-12-27T00:39:41.312Z",
       "category": null
     },
     {
@@ -388,7 +391,7 @@
       "url": "https://golwg.360.cymru/newyddion/addysg/2212429-rhatach-cadw-ysgol-gymraeg-agor-chau?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=8ysar5nw",
       "pubDate": "Tue, 22 Dec 2026 10:04:34 +0000",
       "feedPosition": 15,
-      "fetchedAt": "2026-12-26T12:53:06.616Z",
+      "fetchedAt": "2026-12-27T00:39:41.312Z",
       "category": null
     },
     {
@@ -398,7 +401,7 @@
       "url": "https://golwg.360.cymru/newyddion/cymru/2212432-cefnogaeth-gwmni-teganau-cymreig-wedi-cwymp-mewn?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=GpsLENMj",
       "pubDate": "Tue, 22 Dec 2026 09:38:31 +0000",
       "feedPosition": 16,
-      "fetchedAt": "2026-12-26T12:53:06.616Z",
+      "fetchedAt": "2026-12-27T00:39:41.312Z",
       "category": null
     },
     {
@@ -408,9 +411,9 @@
       "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2212419-cynghorydd-cyntaf-erioed-reform-nghymru-wedi?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=eOsA5Rdn",
       "pubDate": "Tue, 22 Dec 2026 09:01:45 +0000",
       "feedPosition": 17,
-      "fetchedAt": "2026-12-26T12:53:06.616Z",
+      "fetchedAt": "2026-12-27T00:39:41.312Z",
       "category": null
     }
   ],
-  "generatedAt": "2026-12-26T19:23:27.437Z"
+  "generatedAt": "2026-12-27T00:39:41.312Z"
 }
