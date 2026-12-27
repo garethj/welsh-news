@@ -2,6 +2,51 @@
   "date": "2026-12-27",
   "headlines": [
     {
+      "guid": "https://golwg.360.cymru/?p=2212402",
+      "welsh": "“Gyda chynefindra daw difaterwch” – Robat Idris yn rhybuddio rhag derbyn rhyfel fel rhan arferol o fywyd",
+      "english": "“Familiarity breeds contempt” – Robat Idris warns against accepting war as a normal part of life",
+      "url": "https://golwg.360.cymru/newyddion/cymru/2212402-gyda-chynefindra-difaterwch-robat-idris-rhybuddio?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=AOsR0450",
+      "pubDate": "Sun, 27 Dec 2026 07:01:05 +0000",
+      "feedPosition": 0,
+      "fetchedAt": "2026-12-27T13:03:42.998Z",
+      "category": null,
+      "welshGlosses": [
+        "With",
+        "familiarity",
+        "until",
+        "Apathy",
+        "Robat...?",
+        "Idris",
+        "in",
+        "warn",
+        "Dec",
+        "accept",
+        "War",
+        "Like",
+        "Part",
+        "Form",
+        "of",
+        "life"
+      ],
+      "englishGlosses": [
+        "Cyfarwyddedd",
+        "bridiau",
+        "dirmyg",
+        "Robat...?",
+        "Idris",
+        "yn rhybuddio",
+        "erbyn",
+        "derbyn",
+        "Rhyfel",
+        "Graddfeyddunit description in lists",
+        "a.",
+        "arferol",
+        "darn",
+        "o",
+        "bywyd"
+      ]
+    },
+    {
       "guid": "https://golwg.360.cymru/?p=2212379",
       "welsh": "“Gall galwad ffôn olygu gymaint” – neges Nadolig gyntaf Rhun ap Iorwerth fel Prif Weinidog",
       "english": "“A phone call can mean so much” – Rhun ap Iorwerth's first Christmas message as First Minister",
@@ -403,17 +448,7 @@
       "feedPosition": 16,
       "fetchedAt": "2026-12-27T00:39:41.312Z",
       "category": null
-    },
-    {
-      "guid": "https://golwg.360.cymru/?p=2212419",
-      "welsh": "Cynghorydd etholedig cyntaf erioed Reform UK yng Nghymru wedi’i ddiarddel",
-      "english": "The first ever elected Reform UK councilor in Wales has been expelled",
-      "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2212419-cynghorydd-cyntaf-erioed-reform-nghymru-wedi?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=eOsA5Rdn",
-      "pubDate": "Tue, 22 Dec 2026 09:01:45 +0000",
-      "feedPosition": 17,
-      "fetchedAt": "2026-12-27T00:39:41.312Z",
-      "category": null
     }
   ],
-  "generatedAt": "2026-12-27T00:39:41.312Z"
+  "generatedAt": "2026-12-27T13:03:42.998Z"
 }
