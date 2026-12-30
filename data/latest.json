@@ -1,14 +1,69 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "headlines": [
+    {
+      "guid": "https://golwg.360.cymru/?p=2212640",
+      "welsh": "Ewropa",
+      "english": "Europa",
+      "url": "https://golwg.360.cymru/newyddion/rhyngwladol/2212640-ewropa-26?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=OysPl0Pl",
+      "pubDate": "Wed, 30 Dec 2026 11:01:16 +0000",
+      "feedPosition": 0,
+      "fetchedAt": "2026-12-30T14:09:10.495Z",
+      "category": null,
+      "welshGlosses": [
+        "Europa"
+      ],
+      "englishGlosses": [
+        "Ewropa"
+      ]
+    },
+    {
+      "guid": "https://golwg.360.cymru/?p=2212546",
+      "welsh": "Y Barri Lwyd – mamau’n rhoi menywod wrth galon hen draddodiad Cymreig",
+      "english": "Y Barri Lwyd – mothers put women at the heart of an old Welsh tradition",
+      "url": "https://golwg.360.cymru/newyddion/cymru/2212546-barri-lwyd-mamau-rhoi-menywod-wrth-galon?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=18sr7JGW",
+      "pubDate": "Wed, 30 Dec 2026 10:01:50 +0000",
+      "feedPosition": 1,
+      "fetchedAt": "2026-12-30T14:09:10.495Z",
+      "category": null,
+      "welshGlosses": [
+        "the",
+        "Barry, Vale of Glamorgan",
+        "Grey",
+        "mothers",
+        "give",
+        "Woman",
+        "by",
+        "heart",
+        "old",
+        "tradition",
+        "Welsh"
+      ],
+      "englishGlosses": [
+        "Y?w",
+        "Barry",
+        "Lwyd",
+        "Mam",
+        "dora",
+        "Dynes",
+        "am",
+        "'r",
+        "dewr",
+        "o",
+        "un",
+        "Hen",
+        "Cymraeg",
+        "traddodiad"
+      ]
+    },
     {
       "guid": "https://golwg.360.cymru/?p=2211301",
       "welsh": "Cam tuag at ailagor cwest Gruff a Patti Thomas wedi hanner canrif",
-      "english": "A step towards reopening Gruff and Patti Thomas's quest after half a century",
+      "english": "A step towards reopening Gruff and Patti Thomas's case after half a century",
       "url": "https://golwg.360.cymru/newyddion/2211301-cam-ailagor-cwest-gruff-a-patti-thomas?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=NWsrNaOL",
       "pubDate": "Tue, 29 Dec 2026 09:54:02 +0000",
-      "feedPosition": 0,
-      "fetchedAt": "2026-12-29T14:55:00.367Z",
+      "feedPosition": 2,
+      "fetchedAt": "2026-12-30T14:09:10.495Z",
       "category": null,
       "welshGlosses": [
         "Step",
@@ -29,11 +84,11 @@
         "Cam",
         "tua",
         "ailagor",
-        "Llais garw",
+        "Llafar garw",
         "a",
         "Patti",
         "Thomas",
-        "chwilio",
+        "Maint Nod:",
         "Wedi",
         "Hanner",
         "a.",
@@ -46,11 +101,11 @@
       "english": "BBC cuts: The Welsh Language Commissioner is investigating a possible case of criminality",
       "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2212635-toriadau-comisiynydd-gymraeg-ymchwilio-achos-posib?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=Y0s0Wg03",
       "pubDate": "Tue, 29 Dec 2026 00:01:25 +0000",
-      "feedPosition": 1,
-      "fetchedAt": "2026-12-29T14:55:00.367Z",
+      "feedPosition": 3,
+      "fetchedAt": "2026-12-30T14:09:10.495Z",
       "category": null,
       "welshGlosses": [
-        "The cuts",
+        "Cuts to",
         "Bbc",
         "Commissioner",
         "the",
@@ -61,11 +116,11 @@
         "Cause",
         "Possible",
         "of",
-        "offence"
+        "felony"
       ],
       "englishGlosses": [
         "BBC",
-        "torion",
+        "torionau",
         "Y",
         "Cymraeg",
         "",
@@ -85,8 +140,8 @@
       "english": "CND Wales and Plaid Cymru respond to the United States' attack on Cuba",
       "url": "https://golwg.360.cymru/newyddion/rhyngwladol/2212637-cymru-phlaid-cymru-ymateb-ymosodiad-unol?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=AOsR0aRO",
       "pubDate": "Mon, 28 Dec 2026 15:47:20 +0000",
-      "feedPosition": 2,
-      "fetchedAt": "2026-12-29T14:55:00.367Z",
+      "feedPosition": 4,
+      "fetchedAt": "2026-12-30T14:09:10.495Z",
       "category": null,
       "welshGlosses": [
         "CND",
@@ -125,8 +180,8 @@
       "english": "“Familiarity breeds contempt” – Robat Idris warns against accepting war as a normal part of life",
       "url": "https://golwg.360.cymru/newyddion/cymru/2212402-gyda-chynefindra-difaterwch-robat-idris-rhybuddio?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=AOsR0450",
       "pubDate": "Sun, 27 Dec 2026 07:01:05 +0000",
-      "feedPosition": 3,
-      "fetchedAt": "2026-12-29T14:55:00.367Z",
+      "feedPosition": 5,
+      "fetchedAt": "2026-12-30T14:09:10.495Z",
       "category": null,
       "welshGlosses": [
         "With",
@@ -147,7 +202,7 @@
         "life"
       ],
       "englishGlosses": [
-        "Cyfarwyddedd",
+        "Cyfarwyddrwydd",
         "bridiau",
         "dirmyg",
         "Robat...?",
@@ -170,8 +225,8 @@
       "english": "“A phone call can mean so much” – Rhun ap Iorwerth's first Christmas message as First Minister",
       "url": "https://golwg.360.cymru/newyddion/cymru/2212379-gall-galwad-ffon-olygu-gymaint-neges-nadolig?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=NWsrNL45",
       "pubDate": "Fri, 25 Dec 2026 07:01:58 +0000",
-      "feedPosition": 4,
-      "fetchedAt": "2026-12-29T14:55:00.367Z",
+      "feedPosition": 6,
+      "fetchedAt": "2026-12-30T14:09:10.495Z",
       "category": null,
       "welshGlosses": [
         "Can",
@@ -214,18 +269,18 @@
       "english": "The Congregationalists' Christmas Message",
       "url": "https://golwg.360.cymru/newyddion/crefydd/2212558-neges-nadolig-annibynwyr?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=dJsN7GJd",
       "pubDate": "Thu, 24 Dec 2026 12:59:19 +0000",
-      "feedPosition": 5,
-      "fetchedAt": "2026-12-29T14:55:00.367Z",
+      "feedPosition": 7,
+      "fetchedAt": "2026-12-30T14:09:10.495Z",
       "category": null,
       "welshGlosses": [
         "Usage",
         "Christmas",
         "the",
-        "Presbyterians"
+        "Independents"
       ],
       "englishGlosses": [
         "Y",
-        "Congregadianwyr",
+        "Congregadolwyr",
         "Nadolig",
         "Neges"
       ]
@@ -233,52 +288,12 @@
     {
       "guid": "https://golwg.360.cymru/?p=2212576",
       "welsh": "Cadarnhau “ailstrwythuro” yn swyddfa Aelod o’r Senedd sydd wedi’i gyhuddo o ddisodli’i staff ag AI",
-      "english": "Confirmation of \"restructuring\" in the office of a Member of Parliament who has been accused of replacing his staff with AI",
+      "english": "Confirming a “restructuring” in the office of an Assembly Member who has been accused of replacing his staff with AI",
       "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2212576-cadarnhau-ailstrwythuro-swyddfa-aelod-senedd-sydd?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=R7swpPGD",
       "pubDate": "Thu, 24 Dec 2026 12:51:11 +0000",
-      "feedPosition": 6,
-      "fetchedAt": "2026-12-29T14:55:00.367Z",
-      "category": null,
-      "welshGlosses": [
-        "Affirm",
-        "restructuring",
-        "in",
-        "",
-        "Member",
-        "O",
-        "Parliament",
-        "which is",
-        "has been",
-        "accuse",
-        "of",
-        "replace it",
-        "staff",
-        "and",
-        "is it...?"
-      ],
-      "englishGlosses": [
-        "Addysg",
-        "o",
-        "ailstrwythuro",
-        "yn",
-        "'r",
-        "Post",
-        "o",
-        "a.",
-        "Aelod",
-        "o",
-        "Senedd",
-        "Pwy",
-        "Oes",
-        "y bu erioed.",
-        "cyhuddwyd",
-        "o",
-        "yn disodli",
-        "ei",
-        "staff",
-        "gyda",
-        "Aye."
-      ]
+      "feedPosition": 8,
+      "fetchedAt": "2026-12-30T14:09:10.495Z",
+      "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2212451",
@@ -286,35 +301,9 @@
       "english": "Creating a Mabinogi computer game with AI to promote Welsh history",
       "url": "https://golwg.360.cymru/newyddion/2212451-creu-gyfrifiadurol-mabinogi-gydag-hyrwyddo-hanes?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=aAsMaJG8",
       "pubDate": "Thu, 24 Dec 2026 11:59:22 +0000",
-      "feedPosition": 7,
-      "fetchedAt": "2026-12-29T14:55:00.367Z",
-      "category": null,
-      "welshGlosses": [
-        "Create",
-        "Game",
-        "PC game",
-        "the",
-        "Mabinogion",
-        "with",
-        "is it...?",
-        "to",
-        "Promotion",
-        "story",
-        "Wales"
-      ],
-      "englishGlosses": [
-        "Creu",
-        "a.",
-        "Mabinogi",
-        "cyfrifiadur",
-        ".",
-        "gyda",
-        "Aye.",
-        "i",
-        "Hybu",
-        "Cymraeg",
-        "Hanes"
-      ]
+      "feedPosition": 9,
+      "fetchedAt": "2026-12-30T14:09:10.495Z",
+      "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2212561",
@@ -322,8 +311,8 @@
       "english": "“Encouraging” as the Welsh Government's Energy Strategy threatens to derail nuclear plans in the Llynfi Valley",
       "url": "https://golwg.360.cymru/newyddion/amgylchedd/2212561-calonogol-wrth-strategaeth-ynni-llywodraeth-cymru?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=pgseG5RY",
       "pubDate": "Thu, 24 Dec 2026 11:24:51 +0000",
-      "feedPosition": 8,
-      "fetchedAt": "2026-12-29T14:55:00.367Z",
+      "feedPosition": 10,
+      "fetchedAt": "2026-12-30T14:09:10.495Z",
       "category": null
     },
     {
@@ -332,8 +321,8 @@
       "english": "“I was at the hospital every morning at 8am, and back at work by 2pm”",
       "url": "https://golwg.360.cymru/newyddion/cymru/2212443-ysbyty-bore-gwaith-erbyn?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=W0sDRoJJ",
       "pubDate": "Thu, 24 Dec 2026 08:01:21 +0000",
-      "feedPosition": 9,
-      "fetchedAt": "2026-12-29T14:55:00.367Z",
+      "feedPosition": 11,
+      "fetchedAt": "2026-12-30T14:09:10.495Z",
       "category": null
     },
     {
@@ -342,18 +331,18 @@
       "english": "Restructuring the police: \"Remember, different forces can work together!\"",
       "url": "https://golwg.360.cymru/newyddion/gwasanaethau-brys/2212542-ailstrwythuro-heddlu-lluoedd-gwahanol-medru?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=R7swpPWD",
       "pubDate": "Wed, 23 Dec 2026 17:58:50 +0000",
-      "feedPosition": 10,
-      "fetchedAt": "2026-12-29T14:55:00.367Z",
+      "feedPosition": 12,
+      "fetchedAt": "2026-12-30T14:09:10.495Z",
       "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2212533",
       "welsh": "Gallai 1,400 o dai gwyliau ddod oddi ar y gofrestr treth gyngor",
-      "english": "1,400 vacation homes could be removed from the council tax register",
+      "english": "1,400 holiday homes could be removed from the council tax register",
       "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2212533-gallai-1400-gwyliau-ddod-oddi-gofrestr-treth?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=GpsLENap",
       "pubDate": "Wed, 23 Dec 2026 15:25:01 +0000",
-      "feedPosition": 11,
-      "fetchedAt": "2026-12-29T14:55:00.367Z",
+      "feedPosition": 13,
+      "fetchedAt": "2026-12-30T14:09:10.495Z",
       "category": null
     },
     {
@@ -362,8 +351,8 @@
       "english": "The public baths hidden in the centre of Caernarfon",
       "url": "https://golwg.360.cymru/newyddion/arian-a-busnes/2212529-baddonau-cyhoeddus-cuddio-nghanol-caernarfon?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=DpsOARdj",
       "pubDate": "Wed, 23 Dec 2026 15:00:44 +0000",
-      "feedPosition": 12,
-      "fetchedAt": "2026-12-29T14:55:00.367Z",
+      "feedPosition": 14,
+      "fetchedAt": "2026-12-30T14:09:10.495Z",
       "category": null
     },
     {
@@ -372,8 +361,8 @@
       "english": "Questions about the number of places in shelters as the Government encourages people to seek help over Christmas",
       "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2212500-cwestiynau-nifer-llefydd-mewn-llochesi-wrth?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=GpsLEN1j",
       "pubDate": "Wed, 23 Dec 2026 11:18:52 +0000",
-      "feedPosition": 13,
-      "fetchedAt": "2026-12-29T14:55:00.367Z",
+      "feedPosition": 15,
+      "fetchedAt": "2026-12-30T14:09:10.495Z",
       "category": null
     },
     {
@@ -382,8 +371,8 @@
       "english": "The Cambrian News retracts its allegations and apologises unreservedly",
       "url": "https://golwg.360.cymru/newyddion/cymru/2212495-cambrian-news-tynnu-honiadau-ymddiheuro-ddiamod?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=0psg1njp",
       "pubDate": "Wed, 23 Dec 2026 10:56:03 +0000",
-      "feedPosition": 14,
-      "fetchedAt": "2026-12-29T14:55:00.367Z",
+      "feedPosition": 16,
+      "fetchedAt": "2026-12-30T14:09:10.495Z",
       "category": null
     },
     {
@@ -392,30 +381,10 @@
       "english": "Promised 50%, predicted 45% – a gap between Plaid Cymru's promise and the Government's plans",
       "url": "https://golwg.360.cymru/newyddion/cymru/2212479-addo-rhagweld-bwlch-rhwng-addewid-plaid-cymru?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=18sr7JWA",
       "pubDate": "Wed, 23 Dec 2026 10:44:36 +0000",
-      "feedPosition": 15,
-      "fetchedAt": "2026-12-29T14:55:00.367Z",
-      "category": null
-    },
-    {
-      "guid": "https://golwg.360.cymru/?p=2212472",
-      "welsh": "Andy Burnham yn barod i ailystyried datganoli, ond yn codi pryderon am blismona dros y ffin",
-      "english": "Andy Burnham is ready to reconsider devolution, but raises concerns about cross-border policing",
-      "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2212472-andy-burnham-barod-ailystyried-datganoli-codi?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=OysPlyBe",
-      "pubDate": "Tue, 22 Dec 2026 17:03:41 +0000",
-      "feedPosition": 16,
-      "fetchedAt": "2026-12-29T14:55:00.367Z",
-      "category": null
-    },
-    {
-      "guid": "https://golwg.360.cymru/?p=2212458",
-      "welsh": "Llafur yn rhybuddio mai £5m yw’r ‘lleiafswm’ i atal gwasanaethau digartrefedd rhag chwalu",
-      "english": "Labour warns that £5 million is the ‘minimum’ to prevent homelessness services from collapsing",
-      "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2212458-llafur-rhybuddio-lleiafswm-atal-gwasanaethau?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=rns7G1Pd",
-      "pubDate": "Tue, 22 Dec 2026 12:06:44 +0000",
       "feedPosition": 17,
-      "fetchedAt": "2026-12-29T14:55:00.367Z",
+      "fetchedAt": "2026-12-30T14:09:10.495Z",
       "category": null
     }
   ],
-  "generatedAt": "2026-12-29T21:48:35.701Z"
+  "generatedAt": "2026-12-30T14:09:10.495Z"
 }
