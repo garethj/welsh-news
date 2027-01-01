@@ -1,14 +1,72 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "headlines": [
+    {
+      "guid": "https://golwg.360.cymru/?p=2212736",
+      "welsh": "“Mae Stephen Kinnock ar blaned arall”",
+      "english": "“Stephen Kinnock is on another planet”",
+      "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2212736-stephen-kinnock-blaned-arall?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=Y0s0WgyG",
+      "pubDate": "Fri, 01 Jan 2027 09:01:56 +0000",
+      "feedPosition": 0,
+      "fetchedAt": "2027-01-01T14:52:22.884Z",
+      "category": null,
+      "welshGlosses": [
+        "is",
+        "Stephen",
+        "Kinnock",
+        "on",
+        "Planet",
+        "ATM"
+      ],
+      "englishGlosses": [
+        "St. Stephen",
+        "Kinnock",
+        "yw",
+        "ar",
+        "un arall",
+        "Plano"
+      ]
+    },
+    {
+      "guid": "https://golwg.360.cymru/?p=2212733",
+      "welsh": "Baneri ar bontydd, baneri ar draethau, baneri ar… gartrefi",
+      "english": "Banners on bridges, banners on beaches, banners on… homes",
+      "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2212733-baneri-bontydd-baneri-draethau-baneri-gartrefi?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=jDsjO1pR",
+      "pubDate": "Fri, 01 Jan 2027 07:01:26 +0000",
+      "feedPosition": 1,
+      "fetchedAt": "2027-01-01T14:52:22.884Z",
+      "category": null,
+      "welshGlosses": [
+        "Flags",
+        "on",
+        "bridges",
+        "FLAGS",
+        "on",
+        "beaches",
+        "FLAGS",
+        "on",
+        "homes"
+      ],
+      "englishGlosses": [
+        "Baneri",
+        "ar",
+        "pontydd",
+        "Baneri",
+        "ar",
+        "Traeth",
+        "Baneri",
+        "ar",
+        "Cartrefi"
+      ]
+    },
     {
       "guid": "https://golwg.360.cymru/?p=2212706",
       "welsh": "Gwahardd pobol gafodd eu geni ar Ionawr 1, 2009 neu wedyn rhag prynu tybaco",
       "english": "Prohibit people born on or after January 1, 2009 from purchasing tobacco",
       "url": "https://golwg.360.cymru/newyddion/iechyd/2212706-gwahardd-pobol-gafodd-geni-ionawr-2009-rhag-prynu?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=nAs2y3a8",
       "pubDate": "Thu, 31 Dec 2026 07:01:29 +0000",
-      "feedPosition": 0,
-      "fetchedAt": "2026-12-31T14:22:30.745Z",
+      "feedPosition": 2,
+      "fetchedAt": "2027-01-01T14:52:22.884Z",
       "category": null,
       "welshGlosses": [
         "",
@@ -29,7 +87,7 @@
       "englishGlosses": [
         "Gwahardd",
         "Pobl",
-        "ganwyd",
+        "ganed",
         "ar",
         "neu",
         "Wedi",
@@ -47,8 +105,8 @@
       "english": "Europa",
       "url": "https://golwg.360.cymru/newyddion/rhyngwladol/2212640-ewropa-26?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=OysPl0Pl",
       "pubDate": "Wed, 30 Dec 2026 11:01:16 +0000",
-      "feedPosition": 1,
-      "fetchedAt": "2026-12-31T14:22:30.745Z",
+      "feedPosition": 3,
+      "fetchedAt": "2027-01-01T14:52:22.884Z",
       "category": null,
       "welshGlosses": [
         "Europa"
@@ -63,8 +121,8 @@
       "english": "Y Barri Lwyd – mothers put women at the heart of an old Welsh tradition",
       "url": "https://golwg.360.cymru/newyddion/cymru/2212546-barri-lwyd-mamau-rhoi-menywod-wrth-galon?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=18sr7JGW",
       "pubDate": "Wed, 30 Dec 2026 10:01:50 +0000",
-      "feedPosition": 2,
-      "fetchedAt": "2026-12-31T14:22:30.745Z",
+      "feedPosition": 4,
+      "fetchedAt": "2027-01-01T14:52:22.884Z",
       "category": null,
       "welshGlosses": [
         "the",
@@ -102,8 +160,8 @@
       "english": "A step towards reopening Gruff and Patti Thomas's quest after half a century",
       "url": "https://golwg.360.cymru/newyddion/2211301-cam-ailagor-cwest-gruff-a-patti-thomas?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=NWsrNaOL",
       "pubDate": "Tue, 29 Dec 2026 09:54:02 +0000",
-      "feedPosition": 3,
-      "fetchedAt": "2026-12-31T14:22:30.745Z",
+      "feedPosition": 5,
+      "fetchedAt": "2027-01-01T14:52:22.884Z",
       "category": null,
       "welshGlosses": [
         "Step",
@@ -124,11 +182,11 @@
         "Cam",
         "tua",
         "ailagor",
-        "Llais garw",
+        "Llafar garw",
         "a",
         "Patti",
         "Thomas",
-        "chwist",
+        "chwilio",
         "Wedi",
         "Hanner",
         "a.",
@@ -141,8 +199,8 @@
       "english": "BBC cuts: The Welsh Language Commissioner is investigating a possible case of criminality",
       "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2212635-toriadau-comisiynydd-gymraeg-ymchwilio-achos-posib?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=Y0s0Wg03",
       "pubDate": "Tue, 29 Dec 2026 00:01:25 +0000",
-      "feedPosition": 4,
-      "fetchedAt": "2026-12-31T14:22:30.745Z",
+      "feedPosition": 6,
+      "fetchedAt": "2027-01-01T14:52:22.884Z",
       "category": null,
       "welshGlosses": [
         "Cuts to",
@@ -156,7 +214,7 @@
         "Cause",
         "Possible",
         "of",
-        "felony"
+        "offence"
       ],
       "englishGlosses": [
         "BBC",
@@ -180,8 +238,8 @@
       "english": "CND Wales and Plaid Cymru respond to the United States' attack on Cuba",
       "url": "https://golwg.360.cymru/newyddion/rhyngwladol/2212637-cymru-phlaid-cymru-ymateb-ymosodiad-unol?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=AOsR0aRO",
       "pubDate": "Mon, 28 Dec 2026 15:47:20 +0000",
-      "feedPosition": 5,
-      "fetchedAt": "2026-12-31T14:22:30.745Z",
+      "feedPosition": 7,
+      "fetchedAt": "2027-01-01T14:52:22.884Z",
       "category": null,
       "welshGlosses": [
         "CND",
@@ -209,7 +267,7 @@
         "'r",
         "sempyr",
         "Pob stad",
-        "rhuthro",
+        "ymosod",
         "ar",
         "Ciwba"
       ]
@@ -220,44 +278,9 @@
       "english": "“Familiarity breeds contempt” – Robat Idris warns against accepting war as a normal part of life",
       "url": "https://golwg.360.cymru/newyddion/cymru/2212402-gyda-chynefindra-difaterwch-robat-idris-rhybuddio?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=AOsR0450",
       "pubDate": "Sun, 27 Dec 2026 07:01:05 +0000",
-      "feedPosition": 6,
-      "fetchedAt": "2026-12-31T14:22:30.745Z",
-      "category": null,
-      "welshGlosses": [
-        "With",
-        "familiarity",
-        "until",
-        "Apathy",
-        "Robat...?",
-        "Idris",
-        "in",
-        "warn",
-        "Dec",
-        "accept",
-        "War",
-        "Like",
-        "Part",
-        "Form",
-        "of",
-        "life"
-      ],
-      "englishGlosses": [
-        "Cyfarwyddrwydd",
-        "bridiau",
-        "dirmyg",
-        "Robat...?",
-        "Idris",
-        "yn rhybuddio",
-        "erbyn",
-        "derbyn",
-        "Rhyfel",
-        "Graddfeyddunit description in lists",
-        "a.",
-        "arferol",
-        "darn",
-        "o",
-        "bywyd"
-      ]
+      "feedPosition": 8,
+      "fetchedAt": "2027-01-01T14:52:22.884Z",
+      "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2212379",
@@ -265,43 +288,9 @@
       "english": "“A phone call can mean so much” – Rhun ap Iorwerth's first Christmas message as First Minister",
       "url": "https://golwg.360.cymru/newyddion/cymru/2212379-gall-galwad-ffon-olygu-gymaint-neges-nadolig?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=NWsrNL45",
       "pubDate": "Fri, 25 Dec 2026 07:01:58 +0000",
-      "feedPosition": 7,
-      "fetchedAt": "2026-12-31T14:22:30.745Z",
-      "category": null,
-      "welshGlosses": [
-        "Can",
-        "Call",
-        "tel",
-        "edit",
-        "so much",
-        "Usage",
-        "Christmas",
-        "first",
-        "Rhun",
-        "App",
-        "Iorwerth",
-        "Like",
-        "Main",
-        ""
-      ],
-      "englishGlosses": [
-        "A.",
-        "ffôn",
-        "Galw",
-        "Wnewch",
-        "Oman",
-        "Felly",
-        "Llawer",
-        "rhun",
-        "<PROTECTED> ap <PROTECTED>/Meleri Williams",
-        "Iorwerth",
-        "cyntaf",
-        "Nadolig",
-        "neges",
-        "Graddfeyddunit description in lists",
-        "Cyntaf",
-        "baeth"
-      ]
+      "feedPosition": 9,
+      "fetchedAt": "2027-01-01T14:52:22.884Z",
+      "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2212558",
@@ -309,28 +298,28 @@
       "english": "The Congregationalists' Christmas Message",
       "url": "https://golwg.360.cymru/newyddion/crefydd/2212558-neges-nadolig-annibynwyr?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=dJsN7GJd",
       "pubDate": "Thu, 24 Dec 2026 12:59:19 +0000",
-      "feedPosition": 8,
-      "fetchedAt": "2026-12-31T14:22:30.745Z",
+      "feedPosition": 10,
+      "fetchedAt": "2027-01-01T14:52:22.884Z",
       "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2212576",
       "welsh": "Cadarnhau “ailstrwythuro” yn swyddfa Aelod o’r Senedd sydd wedi’i gyhuddo o ddisodli’i staff ag AI",
-      "english": "Confirmation of \"restructuring\" in the office of an MS who has been accused of replacing his staff with AI",
+      "english": "Confirm “restructuring” in the office of an Assembly Member who has been accused of replacing his staff with AI",
       "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2212576-cadarnhau-ailstrwythuro-swyddfa-aelod-senedd-sydd?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=R7swpPGD",
       "pubDate": "Thu, 24 Dec 2026 12:51:11 +0000",
-      "feedPosition": 9,
-      "fetchedAt": "2026-12-31T14:22:30.745Z",
+      "feedPosition": 11,
+      "fetchedAt": "2027-01-01T14:52:22.884Z",
       "category": null
     },
     {
       "guid": "https://golwg.360.cymru/?p=2212451",
       "welsh": "Creu gêm gyfrifiadurol y Mabinogi gydag AI i hyrwyddo hanes Cymru",
-      "english": "Creating a computer game based on the Mabinogion using AI to promote Welsh history",
+      "english": "Creating a computer game based on the Mabinogion with AI to promote Welsh history",
       "url": "https://golwg.360.cymru/newyddion/2212451-creu-gyfrifiadurol-mabinogi-gydag-hyrwyddo-hanes?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=aAsMaJG8",
       "pubDate": "Thu, 24 Dec 2026 11:59:22 +0000",
-      "feedPosition": 10,
-      "fetchedAt": "2026-12-31T14:22:30.745Z",
+      "feedPosition": 12,
+      "fetchedAt": "2027-01-01T14:52:22.884Z",
       "category": null
     },
     {
@@ -339,8 +328,8 @@
       "english": "“Encouraging” as the Welsh Government's Energy Strategy threatens to derail nuclear plans in the Llynfi Valley",
       "url": "https://golwg.360.cymru/newyddion/amgylchedd/2212561-calonogol-wrth-strategaeth-ynni-llywodraeth-cymru?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=pgseG5RY",
       "pubDate": "Thu, 24 Dec 2026 11:24:51 +0000",
-      "feedPosition": 11,
-      "fetchedAt": "2026-12-31T14:22:30.745Z",
+      "feedPosition": 13,
+      "fetchedAt": "2027-01-01T14:52:22.884Z",
       "category": null
     },
     {
@@ -349,8 +338,8 @@
       "english": "“I was at the hospital every morning at 8am, and back at work by 2pm”",
       "url": "https://golwg.360.cymru/newyddion/cymru/2212443-ysbyty-bore-gwaith-erbyn?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=W0sDRoJJ",
       "pubDate": "Thu, 24 Dec 2026 08:01:21 +0000",
-      "feedPosition": 12,
-      "fetchedAt": "2026-12-31T14:22:30.745Z",
+      "feedPosition": 14,
+      "fetchedAt": "2027-01-01T14:52:22.884Z",
       "category": null
     },
     {
@@ -359,8 +348,8 @@
       "english": "Restructuring the police: “Remember, different forces can work together!”",
       "url": "https://golwg.360.cymru/newyddion/gwasanaethau-brys/2212542-ailstrwythuro-heddlu-lluoedd-gwahanol-medru?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=R7swpPWD",
       "pubDate": "Wed, 23 Dec 2026 17:58:50 +0000",
-      "feedPosition": 13,
-      "fetchedAt": "2026-12-31T14:22:30.745Z",
+      "feedPosition": 15,
+      "fetchedAt": "2027-01-01T14:52:22.884Z",
       "category": null
     },
     {
@@ -369,40 +358,10 @@
       "english": "1,400 holiday homes could be removed from the council tax register",
       "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2212533-gallai-1400-gwyliau-ddod-oddi-gofrestr-treth?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=GpsLENap",
       "pubDate": "Wed, 23 Dec 2026 15:25:01 +0000",
-      "feedPosition": 14,
-      "fetchedAt": "2026-12-31T14:22:30.745Z",
-      "category": null
-    },
-    {
-      "guid": "https://golwg.360.cymru/?p=2212529",
-      "welsh": "Y baddonau cyhoeddus sy’n cuddio yng nghanol Caernarfon",
-      "english": "The public baths hidden in the centre of Caernarfon",
-      "url": "https://golwg.360.cymru/newyddion/arian-a-busnes/2212529-baddonau-cyhoeddus-cuddio-nghanol-caernarfon?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=DpsOARdj",
-      "pubDate": "Wed, 23 Dec 2026 15:00:44 +0000",
-      "feedPosition": 15,
-      "fetchedAt": "2026-12-31T14:22:30.745Z",
-      "category": null
-    },
-    {
-      "guid": "https://golwg.360.cymru/?p=2212500",
-      "welsh": "Cwestiynau am nifer y llefydd mewn llochesi wrth i’r Llywodraeth annog pobol i geisio cymorth dros y Nadolig",
-      "english": "Questions about the number of places in shelters as the Government encourages people to seek help over Christmas",
-      "url": "https://golwg.360.cymru/newyddion/gwleidyddiaeth/2212500-cwestiynau-nifer-llefydd-mewn-llochesi-wrth?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=GpsLEN1j",
-      "pubDate": "Wed, 23 Dec 2026 11:18:52 +0000",
       "feedPosition": 16,
-      "fetchedAt": "2026-12-31T14:22:30.745Z",
-      "category": null
-    },
-    {
-      "guid": "https://golwg.360.cymru/?p=2212495",
-      "welsh": "Y Cambrian News yn tynnu honiadau yn ôl ac yn ymddiheuro’n ddiamod",
-      "english": "The Cambrian News withdraws its allegations and apologises unreservedly",
-      "url": "https://golwg.360.cymru/newyddion/cymru/2212495-cambrian-news-tynnu-honiadau-ymddiheuro-ddiamod?mtm_campaign=rss&mtm_kwd=golwg&mtm_id=0psg1njp",
-      "pubDate": "Wed, 23 Dec 2026 10:56:03 +0000",
-      "feedPosition": 17,
-      "fetchedAt": "2026-12-31T14:22:30.745Z",
+      "fetchedAt": "2027-01-01T14:52:22.884Z",
       "category": null
     }
   ],
-  "generatedAt": "2026-12-31T21:20:44.839Z"
+  "generatedAt": "2027-01-01T14:52:22.884Z"
 }
